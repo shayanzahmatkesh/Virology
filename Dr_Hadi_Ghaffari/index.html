@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light" data-lang-mode="fa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="پورتال جامع و دوزبانهٔ ویروس‌شناسی پزشکی — استاد: دکتر هادی غفاری | نویسندگان: شایان زحمت‌کش، ستایش جاویدپور — دانشگاه علوم پزشکی سمنان">
+  <title>پورتال جامع ویروس‌شناسی پزشکی | Medical Virology Portal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='18' fill='%232f6b46'/%3E%3Cg stroke='%23f7fbf6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 6v8m0 36v8M6 32h8m36 0h8M14 14l6 6m24 24 6 6M14 50l6-6m24-24 6-6'/%3E%3C/g%3E%3Ccircle cx='26' cy='28' r='3' fill='%23f7fbf6'/%3E%3Ccircle cx='38' cy='31' r='3' fill='%23f7fbf6'/%3E%3Ccircle cx='30' cy='40' r='3' fill='%23f7fbf6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true,
+        processEnvironments: true,
+        tags: 'none'
+      },
+      svg: {
+        scale: 1.05,
+        displayAlign: 'center',
+        linebreaks: { inline: false }
+      },
+      options: {
+        enableMenu: false,
+        enableSpeech: false,
+        enableBraille: false,
+        enableEnrichment: false,
+        enableExplorer: false,
+        enableComplexity: false,
+        menuOptions: { settings: { enrich: false, speech: false, braille: false, assistiveMml: false } },
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+        ignoreHtmlClass: 'tex2jax_ignore',
+        processHtmlClass: 'tex2jax_process'
+      },
+      startup: { typeset: false }
+    };
+  </script>
+</head>
+<body class="on-home">
+
+  <div class="reading-progress-track" aria-hidden="true">
+    <div id="readingProgressBar" class="reading-progress-fill"></div>
+  </div>
+
+  <div id="moduleLoadingOverlay" class="portal-loading-overlay hidden" role="status" aria-live="polite">
+    <div class="portal-loading-box">
+      <span class="portal-loading-spinner" aria-hidden="true"></span>
+      <span class="lang-fa">در حال بارگذاری مبحث…</span>
+      <span class="lang-en">Loading module…</span>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       STICKY HEADER
+       ====================================================================== -->
+  <header id="atlasHeader" class="atlas-header">
+    <div class="header-inner">
+      <div class="header-brand-group">
+        <button id="tocToggleBtn" class="icon-btn module-only-ctrl" type="button" title="فهرست مطالب / Table of Contents">
+          <span aria-hidden="true" style="font-size:1.15rem;line-height:1">☰</span>
+        </button>
+        <button id="goHomeBtn" class="portal-home-btn module-only-ctrl" type="button" title="بازگشت به صفحه اصلی / Back to Home">
+          <span>🏠</span>
+          <span class="btn-label lang-fa">صفحه اصلی</span>
+          <span class="btn-label lang-en">Home</span>
+        </button>
+        <a id="brandHomeLink" href="#home" class="brand-identity">
+          <span class="brand-mark" aria-hidden="true">
+            <span style="font-size:1.2rem;line-height:1">🦠</span>
+          </span>
+          <span class="brand-text">
+            <strong id="headerBrandFa" class="brand-title-fa lang-fa">پورتال ویروس شناسی</strong>
+            <span id="headerBrandEn" class="brand-title-en lang-en">Medical Virology Portal</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="header-search-wrap module-only-ctrl" role="search">
+        <div class="search-input-box">
+          <span aria-hidden="true" style="font-size:0.95rem">🔍</span>
+          <input id="globalSearchInput" type="search" placeholder="جست‌وجو / Search..." autocomplete="off">
+          <div id="searchControls" class="search-controls hidden">
+            <span id="searchMatchCount" class="search-count">0/0</span>
+            <button id="searchPrevBtn" class="search-nav-btn" type="button" title="قبلی / Prev">▲</button>
+            <button id="searchNextBtn" class="search-nav-btn" type="button" title="بعدی / Next">▼</button>
+            <button id="searchClearBtn" class="search-nav-btn" type="button" title="پاک کردن / Clear">×</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="segmented-control" role="group" aria-label="Language Mode">
+          <button type="button" class="seg-btn" data-lang-switch="bilingual">دوزبانه</button>
+          <button type="button" class="seg-btn active" data-lang-switch="fa">FA</button>
+          <button type="button" class="seg-btn" data-lang-switch="en">EN</button>
+        </div>
+
+        <div class="segmented-control" role="group" aria-label="Theme Mode">
+          <button type="button" class="seg-btn active" data-theme-switch="light" title="روشن / Light">☀</button>
+          <button type="button" class="seg-btn" data-theme-switch="auto" title="خودکار / Auto">Auto</button>
+          <button type="button" class="seg-btn" data-theme-switch="dark" title="تیره / Dark">☾</button>
+        </div>
+
+        <button id="toggleStudyBarBtn" class="action-pill-btn module-only-ctrl" type="button" title="ابزارهای مطالعه / Study Tools">
+          <span>🖍</span>
+          <span class="btn-label lang-fa">مطالعه</span>
+          <span class="btn-label lang-en">Study</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- COMPACT SINGLE-ROW STUDY TOOLBAR -->
+    <div id="studyToolbar" class="study-toolbar hidden" role="toolbar">
+      <div class="study-toolbar-inner">
+        <div class="tool-group">
+          <button type="button" class="tool-btn active" data-study-tool="select"><span class="lang-fa">نشانگر</span><span class="lang-en">Cursor</span></button>
+          <button type="button" class="tool-btn" data-study-tool="highlight"><span class="lang-fa">هایلایت</span><span class="lang-en">Highlight</span></button>
+          <button type="button" class="tool-btn" data-study-tool="underline"><span class="lang-fa">زیرخط</span><span class="lang-en">Underline</span></button>
+          <button type="button" class="tool-btn" data-study-tool="pen"><span class="lang-fa">قلم</span><span class="lang-en">Pen</span></button>
+          <button type="button" class="tool-btn" data-study-tool="eraser"><span class="lang-fa">پاک‌کن</span><span class="lang-en">Eraser</span></button>
+        </div>
+        <span class="et-sep"></span>
+        <div class="tool-group">
+          <button type="button" class="color-swatch active" data-color="yellow" style="--swatch:#fde047"></button>
+          <button type="button" class="color-swatch" data-color="mint" style="--swatch:#6ee7b7"></button>
+          <button type="button" class="color-swatch" data-color="sky" style="--swatch:#7dd3fc"></button>
+          <button type="button" class="color-swatch" data-color="rose" style="--swatch:#e8ac83"></button>
+          <button type="button" class="color-swatch" data-color="crimson" style="--swatch:#b15430"></button>
+          <input id="penSizeRange" type="range" min="1.5" max="10" step="0.5" value="2.5" style="width:65px" title="ضخامت قلم / Pen Width">
+        </div>
+        <span class="et-sep"></span>
+        <div class="tool-group">
+          <button id="undoPenBtn" type="button" class="tool-btn"><span class="lang-fa">بازگردانی قلم</span><span class="lang-en">Undo Pen</span></button>
+          <button id="clearCanvasBtn" type="button" class="tool-btn"><span class="lang-fa">پاک‌سازی قلم</span><span class="lang-en">Clear Pen</span></button>
+          <button id="clearHighlightsBtn" type="button" class="tool-btn"><span class="lang-fa">پاک‌سازی هایلایت‌ها</span><span class="lang-en">Clear Marks</span></button>
+          <button id="exportJsonBtn" type="button" class="tool-btn">JSON ⬇</button>
+          <label class="tool-btn" style="cursor:pointer">JSON ⬆<input id="importJsonInput" type="file" accept="application/json" hidden=""></label>
+          <button id="closeStudyBarBtn" type="button" class="tool-btn active">✓</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ULTRA-COMPACT SINGLE-ROW ADVANCED EDIT TOOLBAR -->
+  </header>
+
+  <div id="sidebarBackdrop" class="sidebar-backdrop hidden" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       MEDICAL VIROLOGY PORTAL — MAIN HOMEPAGE
+       ====================================================================== -->
+  <section id="portalHomeView" class="portal-home-view" aria-label="صفحهٔ اصلی پورتال ویروس شناسی">
+    <div class="portal-hero">
+      <div class="portal-eyebrow-row">
+        <span class="portal-eyebrow">
+          <span aria-hidden="true">🦠</span>
+          <span class="lang-fa">دانشگاه علوم پزشکی سمنان • دانشکده پزشکی • گروه میکروب‌شناسی</span>
+          <span class="lang-en">Semnan University of Medical Sciences • School of Medicine • Department of Microbiology</span>
+        </span>
+      </div>
+
+      <h1 class="portal-hero-title">
+        <span class="lang-fa">پورتال جامع ویروس‌شناسی پزشکی</span>
+        <span class="lang-en">Comprehensive Medical Virology Portal</span>
+      </h1>
+
+      <p class="portal-hero-desc">
+        <span class="lang-fa">مجموعه‌ای یکپارچه، دوزبانه و مبحث‌محور برای یادگیری عمیق و مرور امتحانی ویروس‌شناسی پزشکی؛ از ماهیت و ساختار ویروس، ژنوم و طبقه‌بندی و چرخهٔ تکثیر، بیماری‌زایی و ایمنی و روش‌های تشخیص آزمایشگاهی و ضدویروس‌ها و واکسن‌ها، تا ویروس‌های DNA (هرپس، پاکس، پاپیلوما، پولیوما، پاروو، آدنو) و ویروس‌های RNA (هپاتیت، HIV، آنفلوانزا، پارامیکسو، توگا و آربوویروس‌ها، رابدو، کرونا، روتا و پیکورنا، گاستروانتریت) و عوامل زیرویروسی مانند پریون‌ها — همراه با خلاصه‌های شب‌امتحانی و بانک جامع سؤالات استاد و تألیفی.</span>
+        <span class="lang-en">An integrated, topic-based bilingual portal for mastering medical virology—from viral nature, structure, genome classification, and the replication cycle, through pathogenesis, host immunity, laboratory diagnosis, antivirals, and vaccines, to DNA viruses (herpes, pox, papilloma, polyoma, parvo, adeno) and RNA viruses (hepatitis, HIV, influenza, paramyxo, togavirus &amp; arboviruses, rabies, corona, rota &amp; picorna, gastroenteritis) plus subviral agents such as prions—complete with high-yield summaries and linked exam banks.</span>
+      </p>
+
+      <div class="portal-credits-bar">
+        <div class="credit-pill">
+          <span class="credit-icon">👨‍⚕️</span>
+          <span class="lang-fa"><strong>استاد درس:</strong> دکتر هادی غفاری</span>
+          <span class="lang-en"><strong>Instructor:</strong> Dr. Hadi Ghaffari</span>
+        </div>
+        <div class="credit-pill">
+          <span class="credit-icon">✍️</span>
+          <span class="lang-fa"><strong>نویسندگان و تدوین:</strong> شایان زحمت‌کش، ستایش جاویدپور</span>
+          <span class="lang-en"><strong>Authors &amp; Editors:</strong> Shayan Zahmatkesh, Setayesh Javidpour</span>
+        </div>
+      </div>
+
+      <div class="portal-stats-row">
+        <span class="portal-stat-chip">
+          <span class="lang-fa">✓ ۱۶ مبحث کامل و دسته‌بندی‌شده</span>
+          <span class="lang-en">✓ 16 Complete Thematic Modules</span>
+        </span>
+        <span class="portal-stat-chip">
+          <span class="lang-fa">🌐 کاملاً دوزبانه (فارسی + انگلیسی)</span>
+          <span class="lang-en">🌐 Fully Bilingual (FA + EN)</span>
+        </span>
+        <span class="portal-stat-chip">
+          <span class="lang-fa">⚡ خلاصه‌های کلیدی شب‌امتحانی</span>
+          <span class="lang-en">⚡ High-Yield Exam Summaries</span>
+        </span>
+        <span class="portal-stat-chip">
+          <span class="lang-fa">🧠 ۱۶ مایندمپ اختصاصی (PNG / PDF / Word)</span>
+          <span class="lang-en">🧠 16 Interactive Mindmaps (PNG / PDF / Word)</span>
+        </span>
+        <span class="portal-stat-chip">
+          <span class="lang-fa">📝 ۲۷۸ سؤال چهارگزینه‌ای لینک‌دار (استاد + تألیفی)</span>
+          <span class="lang-en">📝 278 Linked Interactive MCQs (Prof. + Authored)</span>
+        </span>
+      </div>
+
+      <div class="portal-hero-cta">
+        <a href="exports/virology_complete_guide_fa.pdf" download="جزوه-جامع-ویروس-شناسی-پزشکی.pdf" class="portal-pdf-download-btn">
+          <span class="pdf-cta-icon" aria-hidden="true">📥</span>
+          <span class="pdf-cta-text">
+            <strong class="lang-fa">دانلود یکجای جزوهٔ کامل PDF (همهٔ ۱۶ مبحث)</strong>
+            <strong class="lang-en">Download Complete Persian PDF Study Guide (All 16 Modules)</strong>
+            <small class="lang-fa">شامل فهرست مطالب، متن کامل، ۱۶ مایندمپ، شکل‌های علمی کلیدی، خلاصه‌های شب‌امتحانی و ۲۷۸ تست با پاسخ تشریحی</small>
+            <small class="lang-en">Includes TOC, full Persian guide, 16 mindmaps, key figures, summaries &amp; 278 explained MCQs</small>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <div class="portal-section-head">
+      <h2>
+        <span class="lang-fa">📚 مباحث ویروس‌شناسی پزشکی</span>
+        <span class="lang-en">📚 Medical Virology Thematic Modules</span>
+      </h2>
+      <span>
+        <span class="lang-fa">برای ورود به جزوه، خلاصه یا آزمون هر مبحث کلیک کنید</span>
+        <span class="lang-en">Click any module to open its guide, summary, or quiz</span>
+      </span>
+    </div>
+
+    <!-- 16 THEMATIC MODULE CARDS (rendered by app.js) -->
+    <div id="portalModulesGrid" class="portal-active-grid"></div>
+
+    <footer class="atlas-footer" style="margin-top:2.2rem">
+      <div>
+        <span class="lang-fa">پورتال جامع ویروس‌شناسی پزشکی • استاد: دکتر هادی غفاری • نویسندگان: شایان زحمت‌کش، ستایش جاویدپور</span>
+        <span class="lang-en">Medical Virology Portal • Instructor: Dr. Hadi Ghaffari • Authors: Shayan Zahmatkesh, Setayesh Javidpour</span>
+      </div>
+      <span style="font-family:var(--font-en);font-size:0.78rem">SEMUMS • Medical Virology</span>
+    </footer>
+  </section>
+
+  <!-- ======================================================================
+       MODULE READING SHELL (SIDEBAR + MAIN CONTENT + SUMMARY + QUIZ)
+       ====================================================================== -->
+  <div class="atlas-shell">
+    <aside id="tocSidebar" class="atlas-sidebar" aria-label="فهرست مطالب">
+      <div class="sidebar-header">
+        <strong id="sidebarTocHeading" style="font-size:0.86rem;color:var(--accent-primary)">
+          <span class="lang-fa">فهرست مطالب</span>
+          <span class="lang-en">Contents</span>
+        </strong>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button">✕</button>
+      </div>
+      <div class="sidebar-progress-card">
+        <div class="progress-meta">
+          <span><span class="lang-fa">پیشرفت مطالعه</span><span class="lang-en">Reading Progress</span></span>
+          <strong id="tocProgressPercent">0%</strong>
+        </div>
+        <div class="progress-bar-bg"><div id="tocProgressFill" class="progress-bar-fill"></div></div>
+      </div>
+      <nav aria-label="فهرست فصل‌ها"><ol id="tocList" class="toc-list"></ol></nav>
+    </aside>
+
+    <main id="atlasMain" class="atlas-main">
+      <svg id="drawingLayer" class="drawing-layer" aria-hidden="true"></svg>
+
+      <section id="atlasHero" class="atlas-hero">
+        <div class="module-meta-strip">
+          <span class="lang-fa">استاد: دکتر هادی غفاری • نویسندگان: شایان زحمت‌کش، ستایش جاویدپور</span>
+          <span class="lang-en">Instructor: Dr. Hadi Ghaffari • Authors: Shayan Zahmatkesh, Setayesh Javidpour</span>
+        </div>
+        <h1 id="heroTitle" class="hero-title"></h1>
+        <p id="heroLead" class="hero-lead"></p>
+
+        <nav class="quick-nav-grid" aria-label="دسترسی سریع بخش‌های جزوه">
+          <a id="qnavStartGuide" href="#atlasContent" class="quick-nav-card">
+            <div class="qnav-top">
+              <strong class="qnav-title"><span class="lang-fa">📖 شروع مطالعهٔ جزوه</span><span class="lang-en">📖 Start Study Guide</span></strong>
+              <span id="qnavChapterBadge" class="qnav-badge"></span>
+            </div>
+            <span class="qnav-sub">
+              <span class="lang-fa">متن کامل دوزبانه، جداول، نکات بالینی و امتحانی</span>
+              <span class="lang-en">Full bilingual text, tables, clinical &amp; exam pearls</span>
+            </span>
+          </a>
+          <a href="#ne-summary-section" class="quick-nav-card summary-card">
+            <div class="qnav-top">
+              <strong class="qnav-title"><span class="lang-fa">⚡ خلاصهٔ شب‌امتحانی</span><span class="lang-en">⚡ High-Yield Summary</span></strong>
+              <span class="qnav-badge"><span class="lang-fa">مرور سریع</span><span class="lang-en">Quick Review</span></span>
+            </div>
+            <span class="qnav-sub">
+              <span class="lang-fa">چکیدهٔ ساختاریافتهٔ نکات کلیدی، مکانیسم‌ها و مفاهیم پرتکرار</span>
+              <span class="lang-en">Structured key mechanisms, values &amp; exam essentials</span>
+            </span>
+          </a>
+          <a href="#ne-quiz-section" class="quick-nav-card quiz-card">
+            <div class="qnav-top">
+              <strong class="qnav-title"><span class="lang-fa">📝 آزمون تعاملی</span><span class="lang-en">📝 Interactive Quiz</span></strong>
+              <span id="qnavQuizBadge" class="qnav-badge"></span>
+            </div>
+            <span class="qnav-sub">
+              <span class="lang-fa">سؤالات استاد و تألیفی با پاسخ تشریحی و ارجاع مستقیم به متن</span>
+              <span class="lang-en">Prof. &amp; authored MCQs with rationales &amp; direct guide links</span>
+            </span>
+          </a>
+          <a id="qnavMindmapCard" href="mindmap.html?mod=mod1" target="_blank" rel="noopener" class="quick-nav-card mindmap-card">
+            <div class="qnav-top">
+              <strong class="qnav-title"><span class="lang-fa">🧠 مایندمپ مبحث</span><span class="lang-en">🧠 Module Mindmap</span></strong>
+              <span class="qnav-badge"><span class="lang-fa">تب جدید ↗</span><span class="lang-en">New Tab ↗</span></span>
+            </div>
+            <span class="qnav-sub">
+              <span class="lang-fa">نقشهٔ ذهنی تعاملی با دانلود PNG، PDF و Word (سایز A4 افقی)</span>
+              <span class="lang-en">Interactive mindmap with PNG, PDF &amp; Word (A4 landscape) export</span>
+            </span>
+          </a>
+        </nav>
+      </section>
+
+      <div id="atlasContent" class="atlas-content"></div>
+
+      <!-- HIGH-YIELD SUMMARY SECTION -->
+      <section id="ne-summary-section" class="atlas-special-section" aria-label="خلاصهٔ جامع امتحانی">
+        <div class="special-section-header">
+          <div>
+            <span class="special-badge teal"><span class="lang-fa">مرور سریع و شب‌امتحانی</span><span class="lang-en">High-Yield Exam Review</span></span>
+            <h2 id="summaryTitleFa" class="special-title-fa lang-fa"></h2>
+            <p id="summaryTitleEn" class="special-title-en lang-en"></p>
+          </div>
+          <a href="#ne-quiz-section" class="action-pill-btn">
+            <span>📝</span>
+            <span class="lang-fa">رفتن به آزمون</span>
+            <span class="lang-en">Go to Quiz</span>
+          </a>
+        </div>
+        <div id="summaryGridContainer" class="summary-grid"></div>
+      </section>
+
+      <!-- INTERACTIVE QUIZ SECTION -->
+      <section id="ne-quiz-section" class="atlas-special-section quiz-section" aria-label="نمونه سؤالات و آزمون تعاملی">
+        <div class="special-section-header quiz-header">
+          <div class="quiz-header-titles">
+            <span class="special-badge amber"><span class="lang-fa">آزمون تعاملی و خودارزیابی</span><span class="lang-en">Interactive Self-Assessment</span></span>
+            <h2 class="special-title-fa lang-fa">بانک سؤالات و آزمون مبحث</h2>
+            <p class="special-title-en lang-en">Topic Question Bank &amp; Interactive Quiz</p>
+          </div>
+          <button id="quizResetBtn" type="button" class="quiz-reset-btn" title="شروع مجدد آزمون / Reset Quiz">
+            <span class="quiz-reset-icon" aria-hidden="true">↺</span>
+            <span class="quiz-reset-label">
+              <span class="lang-fa">شروع مجدد آزمون</span>
+              <span class="lang-en">Reset Quiz</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="quiz-dashboard">
+          <div class="quiz-stats" aria-live="polite">
+            <div id="qStatTotal" class="qstat-card total"></div>
+            <div id="qStatCorrect" class="qstat-card ok"></div>
+            <div id="qStatWrong" class="qstat-card bad"></div>
+            <div id="qStatPercent" class="qstat-card acc"></div>
+          </div>
+          <div class="quiz-progress-row">
+            <progress id="quizProgress" value="0" max="1" aria-labelledby="qStatTotal"></progress>
+          </div>
+          <p class="quiz-hint">
+            <span class="lang-fa">روی هر گزینه کلیک کنید تا پاسخ تشریحی و لینک مستقیم به محل آن در جزوه نمایش داده شود.</span>
+            <span class="lang-en">Click any option to view the rationale and jump directly to the relevant section.</span>
+          </p>
+        </div>
+
+        <div id="quizFilters" class="quiz-filters" role="group" aria-label="فیلتر سؤالات"></div>
+        <div id="quizList" class="quiz-list"></div>
+      </section>
+
+      <footer class="atlas-footer">
+        <span id="moduleFooterText"></span>
+        <button id="backToTopBtn" type="button" class="back-to-top-btn">
+          <span class="lang-fa">بازگشت به بالا ↑</span>
+          <span class="lang-en">Back to Top ↑</span>
+        </button>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ======================================================================
+       EDITOR MODALS (AUTOMATICALLY STRIPPED IN PUBLIC RELEASE EXPORT)
+       ====================================================================== -->
+
+  <!-- MATHTYPE / FORMULA INSERT MODAL -->
+
+  <!-- ADD TABLE MODAL -->
+
+  <!-- ADD FIGURE MODAL WITH DIRECT COPY-PASTE (CTRL+V) SUPPORT -->
+
+  <!-- LIGHTBOX -->
+  <div id="imageLightbox" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="نمایش تصویر">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-title-group">
+          <span id="lightboxCounter" class="lightbox-counter" dir="ltr">1 / 1</span>
+          <strong id="lightboxTitle" class="lightbox-title">تصویر</strong>
+        </div>
+        <div class="lightbox-tools">
+          <button id="lightboxZoomOutBtn" type="button" class="icon-btn" aria-label="کوچک‌نمایی" title="کوچک‌نمایی (−)">−</button>
+          <span id="lightboxZoomLevel" class="lightbox-zoom-level" dir="ltr" aria-live="polite">100%</span>
+          <button id="lightboxZoomInBtn" type="button" class="icon-btn" aria-label="بزرگ‌نمایی" title="بزرگ‌نمایی (+)">+</button>
+          <button id="lightboxZoomResetBtn" type="button" class="icon-btn lightbox-fit-btn" aria-label="اندازه متناسب با صفحه" title="اندازه متناسب با صفحه (0)">متناسب</button>
+          <button id="lightboxCloseBtn" type="button" class="icon-btn" aria-label="بستن" title="بستن (Esc)">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage">
+        <div id="lightboxMediaContainer" class="lightbox-media-container"></div>
+        <button id="lightboxPrevBtn" type="button" class="lightbox-nav-btn prev" aria-label="تصویر قبلی" title="تصویر قبلی (←)">‹</button>
+        <button id="lightboxNextBtn" type="button" class="lightbox-nav-btn next" aria-label="تصویر بعدی" title="تصویر بعدی (→)">›</button>
+        <div id="lightboxHint" class="lightbox-hint">
+          <span class="lightbox-hint-desktop">بزرگ‌نمایی: اسکرول ماوس یا دو کلیک • جابه‌جایی: کشیدن</span>
+          <span class="lightbox-hint-touch">بزرگ‌نمایی: دو ضربه یا دو انگشت • جابه‌جایی: کشیدن</span>
+        </div>
+      </div>
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- ======================================================================
+       SCRIPTS (MODULAR DATA + ENGINE)
+       ====================================================================== -->
+
+  <script id="publishedStateScript">window.IS_PUBLIC_RELEASE = true;
+window.PORTAL_STORAGE_PREFIX = 'viro_public_';
+window.PORTAL_MODULES = window.PORTAL_MODULES || {};</script>
+  <script src="js/modules/catalog.js"></script>
+  <script>window.GI_MODULES = window.GI_MODULES || [];</script>
+  <script src="js/app.js"></script>
+</body>
+</html>

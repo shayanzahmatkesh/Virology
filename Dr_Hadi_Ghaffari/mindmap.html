@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light" data-lang-mode="fa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>مایندمپ تعاملی ویروس‌شناسی پزشکی | Medical Virology Mindmap</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='18' fill='%232f6b46'/%3E%3Cg stroke='%23f7fbf6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 6v8m0 36v8M6 32h8m36 0h8M14 14l6 6m24 24 6 6M14 50l6-6m24-24 6-6'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mindmap.css">
+</head>
+<body class="mindmap-body">
+  <header class="mm-header">
+    <div class="mm-header-left">
+      <a href="index.html" class="portal-home-btn" title="بازگشت به پورتال اصلی / Back to Portal">
+        <span>🏠</span>
+        <span class="lang-fa">پورتال</span>
+        <span class="lang-en">Portal</span>
+      </a>
+      <div class="mm-select-wrap">
+        <label for="mmSessionSelect" class="sr-only">انتخاب مبحث</label>
+        <select id="mmSessionSelect" class="mm-select" aria-label="انتخاب مبحث مایندمپ"></select>
+      </div>
+    </div>
+
+    <div class="mm-header-center">
+      <button type="button" id="mmDownloadPng" class="mm-export-btn is-png" data-export="png" title="دانلود تصویر باکیفیت PNG">
+        <span>🖼️</span>
+        <span class="lang-fa">دانلود PNG</span>
+        <span class="lang-en">PNG</span>
+      </button>
+      <button type="button" id="mmDownloadPdf" class="mm-export-btn is-pdf" data-export="pdf" title="دانلود PDF سایز A4 افقی">
+        <span>📄</span>
+        <span class="lang-fa">دانلود PDF (A4 افقی)</span>
+        <span class="lang-en">PDF (A4)</span>
+      </button>
+      <button type="button" id="mmDownloadDocx" class="mm-export-btn is-docx" data-export="docx" title="دانلود Word سایز A4 افقی">
+        <span>📝</span>
+        <span class="lang-fa">دانلود Word (A4 افقی)</span>
+        <span class="lang-en">Word (A4)</span>
+      </button>
+    </div>
+
+    <div class="mm-header-right">
+      <div class="segmented-control" role="group" aria-label="Language Mode">
+        <button type="button" class="seg-btn" data-lang-switch="bilingual">دوزبانه</button>
+        <button type="button" class="seg-btn active" data-lang-switch="fa">FA</button>
+        <button type="button" class="seg-btn" data-lang-switch="en">EN</button>
+      </div>
+      <div class="segmented-control" role="group" aria-label="Theme Mode">
+        <button type="button" class="seg-btn active" data-theme-switch="light" title="روشن">☀</button>
+        <button type="button" class="seg-btn" data-theme-switch="dark" title="تیره">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="mm-workspace" id="mmWorkspace">
+    <div class="mm-toolbar" role="toolbar" aria-label="ابزارهای مایندمپ">
+      <button type="button" id="mmZoomOut" class="mm-tool-btn" title="کوچک‌نمایی (−)">−</button>
+      <span id="mmZoomLabel" class="mm-zoom-label" dir="ltr">100%</span>
+      <button type="button" id="mmZoomIn" class="mm-tool-btn" title="بزرگ‌نمایی (+)">+</button>
+      <button type="button" id="mmFitBtn" class="mm-tool-btn" title="متناسب با صفحه">
+        <span class="lang-fa">متناسب</span>
+        <span class="lang-en">Fit</span>
+      </button>
+      <span class="mm-sep"></span>
+      <button type="button" id="mmExpandAll" class="mm-tool-btn">
+        <span class="lang-fa">باز کردن همه</span>
+        <span class="lang-en">Expand All</span>
+      </button>
+      <button type="button" id="mmCollapseAll" class="mm-tool-btn">
+        <span class="lang-fa">جمع کردن همه</span>
+        <span class="lang-en">Collapse All</span>
+      </button>
+      <span class="mm-sep"></span>
+      <a id="mmOpenGuideBtn" href="index.html" class="mm-tool-btn is-link">
+        <span class="lang-fa">📖 جزوهٔ این مبحث</span>
+        <span class="lang-en">📖 Open Guide</span>
+      </a>
+    </div>
+
+    <div id="mmViewport" class="mm-viewport">
+      <div id="mmStage" class="mm-stage">
+        <svg id="mmConnectors" class="mm-connectors" aria-hidden="true"></svg>
+        <div id="mmBoard" class="mm-board"></div>
+      </div>
+    </div>
+
+    <div class="mm-hint-bar">
+      <span class="lang-fa">برای جابه‌جایی صفحه را بکشید • برای بزرگ‌نمایی اسکرول کنید • روی عنوان هر شاخه کلیک کنید تا باز یا بسته شود</span>
+      <span class="lang-en">Drag to pan • Scroll to zoom • Click any branch header to expand or collapse</span>
+    </div>
+  </main>
+
+  <div id="mmToast" class="mm-toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="js/mindmap-data.js"></script>
+  <script src="js/mindmap.js"></script>
+</body>
+</html>
