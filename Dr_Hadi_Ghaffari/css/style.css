@@ -1374,3 +1374,48 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
 [data-theme="dark"] .olumpaye-box .box-title {
   color: #8cc2f5;
 }
+
+/* Expanded 10-Color Study & Pen Palette + Custom Picker */
+.atlas-hl[data-color="emerald"] { background: rgba(16, 185, 129, 0.42); }
+.atlas-hl[data-color="blue"]    { background: rgba(37, 99, 235, 0.30); }
+.atlas-hl[data-color="violet"]  { background: rgba(167, 139, 250, 0.44); }
+.atlas-hl[data-color="pink"]    { background: rgba(244, 114, 182, 0.40); }
+.atlas-hl[data-color="orange"]  { background: rgba(251, 146, 60, 0.44); }
+.atlas-hl[data-color="ink"]     { background: rgba(30, 41, 59, 0.22); }
+.atlas-ul[data-color="emerald"] { text-decoration-color: #10b981; }
+.atlas-ul[data-color="blue"]    { text-decoration-color: #2563eb; }
+.atlas-ul[data-color="violet"]  { text-decoration-color: #7c3aed; }
+.atlas-ul[data-color="pink"]    { text-decoration-color: #db2777; }
+.atlas-ul[data-color="orange"]  { text-decoration-color: #ea580c; }
+.atlas-ul[data-color="ink"]     { text-decoration-color: #1e293b; }
+[data-theme="dark"] .atlas-hl[data-color="ink"] { background: rgba(226, 232, 240, 0.24); }
+[data-theme="dark"] .atlas-ul[data-color="ink"] { text-decoration-color: #e2e8f0; }
+
+.custom-color-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-card);
+  cursor: pointer;
+  font-size: 0.78rem;
+  overflow: hidden;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+.custom-color-wrap:hover,
+.custom-color-wrap.active {
+  border-color: var(--accent-primary);
+  transform: scale(1.12);
+}
+.custom-color-wrap input[type="color"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}

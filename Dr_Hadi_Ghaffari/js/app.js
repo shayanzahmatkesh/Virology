@@ -1912,6 +1912,10 @@
     const span = document.createElement('span');
     span.className = type === 'highlight' ? 'atlas-hl' : 'atlas-ul';
     span.dataset.color = state.studyColor;
+    if (typeof state.studyColor === 'string' && state.studyColor.startsWith('#')) {
+      if (tool === 'highlight') span.style.background = state.studyColor + '55';
+      else span.style.textDecorationColor = state.studyColor;
+    }
     try {
       range.surroundContents(span);
       sel.removeAllRanges();
@@ -1924,12 +1928,12 @@
     const svg = $('#drawingLayer');
     if (!svg) return;
     svg.innerHTML = '';
-    const colors = { yellow: '#eab308', mint: '#10b981', sky: '#0284c7', rose: '#e8ac83', crimson: '#b15430' };
+    const colors = { yellow: '#eab308', mint: '#34d399', emerald: '#10b981', sky: '#0284c7', blue: '#2563eb', violet: '#7c3aed', pink: '#db2777', orange: '#ea580c', rose: '#e8ac83', crimson: '#dc2626', ink: '#1e293b' };
     state.penStrokes.forEach((st, idx) => {
       const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
       path.setAttribute('d', st.d);
       path.setAttribute('fill', 'none');
-      path.setAttribute('stroke', colors[st.color] || '#b15430');
+      path.setAttribute('stroke', (typeof st.color === 'string' && st.color.startsWith('#')) ? st.color : (colors[st.color] || '#dc2626'));
       path.setAttribute('stroke-width', st.size || 2.5);
       path.setAttribute('stroke-linecap', 'round');
       path.setAttribute('stroke-linejoin', 'round');
@@ -2611,8 +2615,30 @@
     $$('[data-theme-switch]').forEach(b => b.addEventListener('click', () => applyTheme(b.dataset.themeSwitch)));
 
     // Home & Module Open
-    $('#goHomeBtn').addEventListener('click', goHome);
+    $('#goHomeBtn').addEventListener('click', () => goHome());
     $('#brandHomeLink').addEventListener('click', e => { e.preventDefault(); goHome(); });
+
+    // Intercept ALL in-module anchor links (#ne-summary-section, #ne-quiz-section, TOC chapters)
+    // so they scroll smoothly and update History as #modX/targetId without ever triggering goHome()!
+    document.addEventListener('click', e => {
+      const link = e.target.closest('a[href^="#"]');
+      if (!link || link.id === 'brandHomeLink') return;
+      const raw = (link.getAttribute('href') || '').slice(1).trim();
+      if (!raw || raw === 'home') return;
+      if (state.activeModId) {
+        const targetEl = document.getElementById(raw);
+        if (targetEl) {
+          e.preventDefault();
+          document.body.classList.remove('sidebar-open');
+          $('#sidebarBackdrop').classList.add('hidden');
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          safePushHistory(
+            { view: 'module', modId: state.activeModId, targetId: raw },
+            '#' + state.activeModId + '/' + raw
+          );
+        }
+      }
+    });
     document.addEventListener('click', e => {
       const openBtn = e.target.closest('[data-open-mod]');
       if (openBtn) {
@@ -2707,7 +2733,23 @@
     $$('.color-swatch').forEach(b => b.addEventListener('click', () => {
       state.studyColor = b.dataset.color;
       $$('.color-swatch').forEach(x => x.classList.toggle('active', x === b));
+      const cw = $('.custom-color-wrap');
+      if (cw) cw.classList.remove('active');
     }));
+    const customPicker = $('#customPenColor');
+    if (customPicker) {
+      const applyCustom = () => {
+        state.studyColor = customPicker.value;
+        $$('.color-swatch').forEach(x => x.classList.remove('active'));
+        const cw = $('.custom-color-wrap');
+        if (cw) {
+          cw.classList.add('active');
+          cw.style.background = customPicker.value;
+        }
+      };
+      customPicker.addEventListener('input', applyCustom);
+      customPicker.addEventListener('change', applyCustom);
+    }
     $('#penSizeRange').addEventListener('input', e => { state.penSize = Number(e.target.value); });
     $('#atlasMain').addEventListener('mouseup', () => {
       if (state.studyTool === 'highlight' || state.studyTool === 'underline') applyTextAnnotation(state.studyTool);
@@ -3237,9 +3279,23 @@
         }
         return;
       }
+      const cleanHash = String(window.location.hash || '').replace(/^#/, '').trim();
+      if (state.activeModId && cleanHash && cleanHash !== 'home' && !cleanHash.includes('/')) {
+        const inPageEl = document.getElementById(cleanHash);
+        if (inPageEl && !(window.PORTAL_MODULES && window.PORTAL_MODULES[cleanHash])) {
+          inPageEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
+      }
       const route = parseRouteHash(window.location.hash);
       if (route.view === 'module' && route.modId) {
-        openModule(route.modId, route.targetId, { fromPopstate: true });
+        if (state.activeModId === route.modId) {
+          const el = route.targetId ? document.getElementById(route.targetId) : null;
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          else window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          openModule(route.modId, route.targetId, { fromPopstate: true });
+        }
       } else {
         goHome({ fromPopstate: true });
       }
