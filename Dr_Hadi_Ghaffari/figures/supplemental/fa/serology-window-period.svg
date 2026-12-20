@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbf8"/>
+      <stop offset="100%" stop-color="#eaf1ea"/>
+    </linearGradient>
+    <linearGradient id="windowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9a23b" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#e9a23b" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#2f6b46"/>
+  <text x="800" y="84" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="middle" fill="#1b3022">دورهٔ پنجرهٔ سرولوژیک پس از عفونت حاد ویروسی</text>
+  <text x="800" y="130" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#4f6354">الگوی کلاسیک: اوج زودرس RNA/آنتی‌ژن، صعود و افت گذرای IgM در نقاهت و ماندگاری طولانی‌مدت IgG</text>
+
+  <rect x="130" y="175" width="1340" height="615" rx="22" fill="#ffffff" stroke="#d0ddd0" stroke-width="2"/>
+
+  <rect x="235" y="220" width="255" height="450" fill="url(#windowGrad)"/>
+  <line x1="490" y1="220" x2="490" y2="670" stroke="#c9841c" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="252" y="232" width="222" height="54" rx="10" fill="#fff7e6" stroke="#e2b45d" stroke-width="1.5"/>
+  <text x="363" y="255" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="middle" fill="#8c580a">دورهٔ پنجره (Window)</text>
+  <text x="363" y="276" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#9c6818">آنتی‌بادی منفی • PCR/آنتی‌ژن مثبت</text>
+
+  <line x1="235" y1="310" x2="1410" y2="310" stroke="#edf3ed" stroke-width="1.5"/>
+  <line x1="235" y1="430" x2="1410" y2="430" stroke="#edf3ed" stroke-width="1.5"/>
+  <line x1="235" y1="550" x2="1410" y2="550" stroke="#edf3ed" stroke-width="1.5"/>
+
+  <line x1="235" y1="615" x2="1410" y2="615" stroke="#6c7f70" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="1400" y="604" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#5e7263">آستانهٔ تشخیص آزمایشگاه</text>
+
+  <line x1="235" y1="670" x2="1415" y2="670" stroke="#364a3c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="235" y1="670" x2="235" y2="215" stroke="#364a3c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="825" y="760" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1f2e24">زمان پس از مواجهه و عفونت →</text>
+  <text x="172" y="445" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2e24" transform="rotate(-90 172 445)">غلظت نسبی / تیتر</text>
+
+  <path d="M 240 662 C 295 655, 340 440, 420 315 C 470 245, 540 265, 610 420 C 660 535, 720 635, 810 662" fill="none" stroke="#c0392b" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M 240 665 L 440 665 C 500 662, 545 555, 615 415 C 665 320, 735 305, 800 375 C 885 465, 965 595, 1110 648 C 1210 664, 1310 665, 1405 665" fill="none" stroke="#d98218" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M 240 666 L 545 666 C 625 662, 695 570, 785 430 C 865 305, 955 268, 1085 268 L 1405 274" fill="none" stroke="#2563a6" stroke-width="7.5" stroke-linecap="round"/>
+
+  <rect x="445" y="216" width="235" height="36" rx="10" fill="#fdecea" stroke="#e4a9a2" stroke-width="1.5"/>
+  <text x="562" y="240" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#a82a1e">آنتی‌ژن / RNA ویروس</text>
+
+  <rect x="652" y="266" width="235" height="36" rx="10" fill="#fff5e4" stroke="#ecc07b" stroke-width="1.5"/>
+  <text x="770" y="290" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#b3670c">IgM (عفونت حاد / گذرا)</text>
+
+  <rect x="1080" y="216" width="275" height="36" rx="10" fill="#eaf2fc" stroke="#9fc1e8" stroke-width="1.5"/>
+  <text x="1217" y="240" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#1d4f88">IgG (پایدار / ایمنی طولانی)</text>
+
+  <line x1="362" y1="670" x2="362" y2="686" stroke="#364a3c" stroke-width="2.5"/>
+  <line x1="650" y1="670" x2="650" y2="686" stroke="#364a3c" stroke-width="2.5"/>
+  <line x1="940" y1="670" x2="940" y2="686" stroke="#364a3c" stroke-width="2.5"/>
+  <line x1="1250" y1="670" x2="1250" y2="686" stroke="#364a3c" stroke-width="2.5"/>
+
+  <text x="362" y="714" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4f6354">فاز حاد / پنجره</text>
+  <text x="650" y="714" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4f6354">سروکانورژن</text>
+  <text x="940" y="714" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4f6354">نقاهت (افت IgM)</text>
+  <text x="1250" y="714" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4f6354">ایمنی قدیمی (IgG+)</text>
+
+  <text x="800" y="858" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7f70">پورتال جامع ویروس‌شناسی پزشکی  •  دانشگاه علوم پزشکی سمنان</text>
+</svg>

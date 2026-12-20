@@ -1347,3 +1347,30 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
+
+/* Basic Sciences Exam Pearl Callout Box (در آزمون علوم پایه) */
+.olumpaye-box {
+  background: linear-gradient(135deg, #f0f5fc 0%, #e7effa 100%);
+  border: 1px solid #b8cde8;
+  border-inline-start: 4px solid #2b5c8f;
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  margin: 0.95rem 0;
+  color: #1c2c40;
+}
+.olumpaye-box .box-title {
+  display: block;
+  font-weight: 800;
+  color: #1d4673;
+  margin-bottom: 0.35rem;
+  font-size: 0.92rem;
+}
+[data-theme="dark"] .olumpaye-box {
+  background: rgba(43, 92, 143, 0.16);
+  border-color: rgba(123, 180, 236, 0.32);
+  border-inline-start-color: #6ea8e5;
+  color: #e3eef9;
+}
+[data-theme="dark"] .olumpaye-box .box-title {
+  color: #8cc2f5;
+}

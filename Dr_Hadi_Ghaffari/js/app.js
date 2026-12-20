@@ -337,7 +337,7 @@
     if (!window.GI_MODULES || !window.GI_MODULES.length) return;
     const sourceLabels = {
       prof: { fa: 'سؤالات استاد', en: 'Professor’s Questions' },
-      authored: { fa: 'سؤالات تألیفی', en: 'Authored Questions' }
+      olumpaye: { fa: 'سؤالات علوم پایه', en: 'Basic Sciences Questions' }, authored: { fa: 'سؤالات علوم پایه', en: 'Basic Sciences Questions' }
     };
     const out = window.PORTAL_MODULES || {};
     window.GI_MODULES.forEach((m, mIdx) => {
@@ -388,7 +388,7 @@
           bullets: (card.points || card.bullets || []).map(pt => ({ fa: pt.fa || '', en: pt.en || '' }))
         })),
         quiz: (m.quiz || []).map(q => {
-          const srcKey = q.source === 'prof' ? 'prof' : 'authored';
+          const srcKey = q.source === 'prof' ? 'prof' : (q.source === 'olumpaye' ? 'olumpaye' : 'authored');
           const srcLabel = sourceLabels[srcKey] || sourceLabels.authored;
           const sec = sectionById[q.sectionId];
           return {
@@ -1538,6 +1538,22 @@
     return wrap;
   }
 
+  function resolveFigSrc(src) {
+    const s = String(src || '');
+    if (!s) return s;
+    if (state.langMode !== 'en' && s.startsWith('figures/supplemental/') && !s.startsWith('figures/supplemental/fa/') && s.endsWith('.svg')) {
+      return 'figures/supplemental/fa/' + s.slice('figures/supplemental/'.length);
+    }
+    return s;
+  }
+
+  function refreshLocalizedFigures() {
+    $$('img[data-orig-src]').forEach(img => {
+      const orig = img.getAttribute('data-orig-src');
+      if (orig) img.src = resolveFigSrc(orig);
+    });
+  }
+
   function galleryText(value) {
     return String(value || '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
   }
@@ -1576,7 +1592,7 @@
     ` : '';
     const thumbs = figures.length > 1 ? '<div class="gallery-thumbs">' + figures.map((fig, i) => `
       <button type="button" class="gallery-thumb ${i === 0 ? 'active' : ''}" data-gal-idx="${chIdx},${spIdx},${i}">
-        <img src="${galleryText(fig.src)}" alt="${galleryText(figPlain(fig, 'tag')) || i + 1}">
+        <img src="${galleryText(resolveFigSrc(fig.src))}" data-orig-src="${galleryText(fig.src)}" alt="${galleryText(figPlain(fig, 'tag')) || i + 1}">
       </button>
     `).join('') + '</div>' : '';
 
@@ -1590,7 +1606,7 @@
         </div>
         <div class="gallery-stage">
           <div class="gallery-media" data-open-lightbox="${chIdx},${spIdx},0">
-            <img src="${galleryText(f.src)}" alt="${galleryText(figPlain(f, 'tag'))}">
+            <img src="${galleryText(resolveFigSrc(f.src))}" data-orig-src="${galleryText(f.src)}" alt="${galleryText(figPlain(f, 'tag'))}">
           </div>
         </div>
         <div class="gallery-footer">
@@ -1642,7 +1658,7 @@
 
   // ---------- Interactive Quiz ----------
   const quizTopics = {
-    'سؤالات استاد':'Professor’s Questions', 'سؤالات تألیفی':'Authored Questions',
+    'سؤالات استاد':'Professor’s Questions', 'سؤالات علوم پایه':'Basic Sciences Questions', 'سؤالات تألیفی':'Authored Questions',
     'ایمنی و مقررات':'Lab safety', 'میکروسکوپ نوری':'Light microscopy',
     'کلیات خون و گسترش':'Blood & smears', 'رنگ‌آمیزی گیمسا':'Giemsa staining',
     'فرمول لکوسیتر (DLC)':'Differential count (DLC)', 'شمارش RBC':'RBC count',
@@ -3238,7 +3254,7 @@
     $('.gallery-counter', box).textContent = `${idx + 1} / ${figs.length}`;
     $('.gallery-media img', box).alt = figPlain(f, 'tag');
     $('.gallery-fig-tag', box).innerHTML = figText(f, 'tag') || 'تصویر';
-    $('.gallery-media img', box).src = f.src;
+    $('.gallery-media img', box).src = resolveFigSrc(f.src); $('.gallery-media img', box).setAttribute('data-orig-src', f.src);
     $('.gallery-media', box).dataset.openLightbox = `${chIdx},${spIdx},${idx}`;
     $('.gallery-cap-text', box).innerHTML = figText(f, 'caption');
     const del = $('[data-gal-del]', box);

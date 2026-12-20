@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" direction="rtl">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbf8"/>
+      <stop offset="100%" stop-color="#eaf1ea"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1f3d29" flood-opacity="0.09"/>
+    </filter>
+    <marker id="flowArrowRtl" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M1,1 L13,7 L1,13 L4,7 Z" fill="#2f6b46"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#2f6b46"/>
+  <text x="800" y="90" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="38" font-weight="800" fill="#1b3022" text-anchor="middle">مقایسهٔ واکسن‌های فلج اطفال: IPV (سالک) در برابر OPV (سابین)</text>
+  <text x="800" y="138" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21" font-weight="500" fill="#4f6354" text-anchor="middle">هر دو از فلج اطفال پیشگیری می‌کنند اما ایمنی مخاطی و پروفایل ایمنی آن‌ها متفاوت است</text>
+  <rect x="685" y="158" width="230" height="30" rx="15" fill="#dce8dc"/>  <text x="800" y="179" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="14" font-weight="700" fill="#2f6b46" text-anchor="middle">نمای مقایسه‌ای</text>
+  <rect x="814.0" y="208" width="730.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 834.0 208.0 H 1524.0 A 20.0 20.0 0 0 1 1544.0 228.0 V 292.0 H 814.0 V 228.0 A 20.0 20.0 0 0 1 834.0 208.0 Z" fill="#2b5c8f"/>
+  <text x="1179.0" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff" text-anchor="middle">واکسن تزریقی کشته‌شده (IPV / سالک)</text>
+  <circle cx="1515.0" cy="335.9" r="5" fill="#2b5c8f"/>
+  <text x="1498.0" y="343.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ویروس کاملاً غیرفعال (کشته‌شده با فرمالین) —</text>
+  <text x="1498.0" y="374.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">تزریق عضلانی</text>
+  <line x1="836.0" y1="395.4" x2="1522.0" y2="395.4" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1515.0" cy="417.8" r="5" fill="#2b5c8f"/>
+  <text x="1498.0" y="424.9" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ایجاد IgG سرمی قوی و محافظت کامل از سیستم عصبی</text>
+  <text x="1498.0" y="456.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">مرکزی</text>
+  <line x1="836.0" y1="477.3" x2="1522.0" y2="477.3" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1515.0" cy="499.7" r="5" fill="#2b5c8f"/>
+  <text x="1498.0" y="506.8" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">کاملاً ایمن در نقص ایمنی؛ صفر درصد خطر فلج ناشی</text>
+  <text x="1498.0" y="538.3" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">از واکسن (VAPP)</text>
+  <line x1="836.0" y1="559.2" x2="1522.0" y2="559.2" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1515.0" cy="581.6" r="5" fill="#2b5c8f"/>
+  <text x="1498.0" y="588.7" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">القای IgA مخاطی روده محدودتر است (قطع انتقال کمتر</text>
+  <text x="1498.0" y="620.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">از OPV)</text>
+  <rect x="56.0" y="208" width="730.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 76.0 208.0 H 766.0 A 20.0 20.0 0 0 1 786.0 228.0 V 292.0 H 56.0 V 228.0 A 20.0 20.0 0 0 1 76.0 208.0 Z" fill="#2f6b46"/>
+  <text x="421.0" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff" text-anchor="middle">واکسن خوراکی زندهٔ ضعیف‌شده (OPV / سابین)</text>
+  <circle cx="757.0" cy="335.9" r="5" fill="#2f6b46"/>
+  <text x="740.0" y="343.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ویروس زندهٔ ضعیف‌شده — تجویز آسان خوراکی (قطره) و</text>
+  <text x="740.0" y="374.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ارزان</text>
+  <line x1="78.0" y1="395.4" x2="764.0" y2="395.4" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="757.0" cy="417.8" r="5" fill="#2f6b46"/>
+  <text x="740.0" y="424.9" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">القای قوی هم IgG سرمی و هم IgA ترشحی روده ← قطع</text>
+  <text x="740.0" y="456.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">انتقال و ایمنی جمعی</text>
+  <line x1="78.0" y1="477.3" x2="764.0" y2="477.3" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="757.0" cy="499.7" r="5" fill="#2f6b46"/>
+  <text x="740.0" y="506.8" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">منع مصرف در نقص ایمنی شدید و افراد هم‌خانه با</text>
+  <text x="740.0" y="538.3" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">بیمار دچار نقص ایمنی</text>
+  <line x1="78.0" y1="559.2" x2="764.0" y2="559.2" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="757.0" cy="581.6" r="5" fill="#2f6b46"/>
+  <text x="740.0" y="588.7" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">خطر بسیار نادر بازگشت ویرولانس و ایجاد VAPP یا</text>
+  <text x="740.0" y="620.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21.0" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">VDPV</text>
+  <text x="800" y="858" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#6b7f70" text-anchor="middle">پورتال جامع ویروس‌شناسی پزشکی  •  دانشگاه علوم پزشکی سمنان</text>
+</svg>

@@ -159,7 +159,7 @@ window.VIRO_MINDMAPS = {
         titleFa: "HSV-1 و HSV-2",
         titleEn: "HSV-1 & HSV-2",
         items: [
-          { fa: "HSV-1: تبخال دهانی، کراتوکونژنکتیویت، آنسفالیت لوب تمپورال (نهفتگی تری‌ژمینال)", en: "HSV-1: oral herpes, keratitis, temporal lobe encephalitis (trigeminal)" },
+          { fa: "HSV-1: تبخال دهانی، کراتوکونژنکتیویت، انسفالیت لوب تمپورال (نهفتگی تری‌ژمینال)", en: "HSV-1: oral herpes, keratitis, temporal lobe encephalitis (trigeminal)" },
           { fa: "HSV-2: تبخال تناسلی و هرپس نوزادی هنگام زایمان (نهفتگی ساکرال)", en: "HSV-2: genital herpes & neonatal herpes (sacral ganglia)" },
           { fa: "اسمیر تزانک (Tzanck): سلول‌های غول‌پیکر چند‌هسته‌ای + Cowdry A", en: "Tzanck smear: multinucleated giant cells + Cowdry A inclusions" }
         ]
@@ -171,7 +171,7 @@ window.VIRO_MINDMAPS = {
         items: [
           { fa: "عفونت اولیه: آبله‌مرغان (راش ناهم‌زمان؛ همه مراحل هم‌زمان روی تنه)", en: "Primary: Varicella (asynchronous rash: papules/vesicles/crusts)" },
           { fa: "عود: زونا (Herpes Zoster) — وزیکول‌های دردناک درماتومی یک‌طرفه", en: "Reactivation: Shingles — painful unilateral dermatomal vesicles" },
-          { fa: "عوارض: نورالژی پس از زونا (PHN)، سندروم ری با آسپرین", en: "Complications: postherpetic neuralgia (PHN), Reye syndrome" }
+          { fa: "عوارض: نورالژی پس از زونا (PHN)، سندرم ری با آسپرین", en: "Complications: postherpetic neuralgia (PHN), Reye syndrome" }
         ]
       },
       {
@@ -201,7 +201,7 @@ window.VIRO_MINDMAPS = {
         titleFa: "تشخیص و درمان",
         titleEn: "Diagnosis & Therapy",
         items: [
-          { fa: "استاندارد طلایی آنسفالیت و ضایعات: PCR (به‌ویژه CSF)", en: "Gold standard for encephalitis/lesions: PCR (especially CSF)" },
+          { fa: "استاندارد طلایی انسفالیت و ضایعات: PCR (به‌ویژه CSF)", en: "Gold standard for encephalitis/lesions: PCR (especially CSF)" },
           { fa: "آسیکلوویر / والاسیکلوویر برای HSV و VZV (نیازمند TK ویروسی)", en: "Acyclovir / Valacyclovir for HSV & VZV (viral TK dependent)" },
           { fa: "گانسیکلوویر / والگانسیکلوویر برای CMV؛ فوسکارنت در مقاومت به TK", en: "Ganciclovir for CMV; Foscarnet for TK-mutant resistance" }
         ]
@@ -443,7 +443,7 @@ window.VIRO_MINDMAPS = {
         titleEn: "Clinical & Diagnosis",
         items: [
           { fa: "شروع ناگهانی تب بالا، میالژی، سردرد و سرفهٔ خشک", en: "Abrupt high fever, myalgia, headache & dry cough" },
-          { fa: "عوارض: پنومونی ویروسی اولیه، پنومونی باکتریایی ثانویه (S. aureus / S. pneumoniae)، سندروم ری", en: "Complications: secondary bacterial pneumonia, Reye syndrome (aspirin)" },
+          { fa: "عوارض: پنومونی ویروسی اولیه، پنومونی باکتریایی ثانویه (S. aureus / S. pneumoniae)، سندرم ری", en: "Complications: secondary bacterial pneumonia, Reye syndrome (aspirin)" },
           { fa: "تشخیص: RT-PCR سواب نازوفارنکس (استاندارد طلایی) و تست سریع آنتی‌ژن", en: "Diagnosis: nasopharyngeal RT-PCR (gold standard) & rapid Ag test" }
         ]
       },
@@ -486,7 +486,7 @@ window.VIRO_MINDMAPS = {
         items: [
           { fa: "پرودروم ۳C: سرفه (Cough)، آبریزش (Coryza)، کونژنکتیویت + لکه‌های کوپلیک", en: "3C prodrome (Cough, Coryza, Conjunctivitis) + pathognomonic Koplik spots" },
           { fa: "راش ماکولوپاپولار از خط رویش مو و صورت به پایین؛ سلول وارتین-فینکلدی", en: "Descending maculopapular rash from hairline; Warthin-Finkeldey cells" },
-          { fa: "عوارض: پنومونی (شایع‌ترین علت مرگ)، آنسفالیت، SSPE (سال‌ها بعد)", en: "Complications: pneumonia, encephalitis, fatal late SSPE" },
+          { fa: "عوارض: پنومونی (شایع‌ترین علت مرگ)، انسفالیت، SSPE (سال‌ها بعد)", en: "Complications: pneumonia, encephalitis, fatal late SSPE" },
           { fa: "تجویز ویتامین A باعث کاهش چشمگیر مرگ‌ومیر کودکان می‌شود؛ پیشگیری با MMR", en: "Vitamin A reduces pediatric mortality; prevented by MMR vaccine" }
         ]
       },
@@ -517,7 +517,7 @@ window.VIRO_MINDMAPS = {
         items: [
           { fa: "RSV (پنوموویریده): شایع‌ترین علت برونشیولیت و پنومونی نوزادان (ویزینگ)", en: "RSV (Pneumoviridae): #1 cause of infant bronchiolitis & wheezing" },
           { fa: "پیشگیری RSV: آنتی‌بادی مونوکلونال (نیرسویماب / پالیویزوماب) و واکسن مادران/سالمندان", en: "RSV prevention: Nirsevimab/Palivizumab mAb & maternal/older-adult vaccines" },
-          { fa: "ویروس نیپا و هندرا: مخزن خفاش میوه‌خوار ← آنسفالیت و نارسایی تنفسی کشنده", en: "Nipah & Hendra: fruit bat reservoir → fatal encephalitis/pneumonia" }
+          { fa: "ویروس نیپا و هندرا: مخزن خفاش میوه‌خوار ← انسفالیت و نارسایی تنفسی کشنده", en: "Nipah & Hendra: fruit bat reservoir → fatal encephalitis/pneumonia" }
         ]
       }
     ]
@@ -601,7 +601,7 @@ window.VIRO_MINDMAPS = {
         titleEn: "Clinically Important Alphaviruses",
         items: [
           { fa: "گروه آرتریت‌زا: چیکونگونیا (ناقل Aedes ← تب و پلی‌آرتریت شدید ناتوان‌کننده)", en: "Arthritogenic: Chikungunya (Aedes → severe debilitating polyarthritis)" },
-          { fa: "گروه آنسفالیت‌زا (قارهٔ آمریکا): آنسفالیت اسبی شرقی (EEE — شدیدترین)، غربی (WEE)، ونزوئلایی (VEE)", en: "Encephalitic: Eastern (EEE — most lethal), Western (WEE) & Venezuelan (VEE)" },
+          { fa: "گروه انسفالیت‌زا (قارهٔ آمریکا): انسفالیت اسبی شرقی (EEE — شدیدترین)، غربی (WEE)، ونزوئلایی (VEE)", en: "Encephalitic: Eastern (EEE — most lethal), Western (WEE) & Venezuelan (VEE)" },
           { fa: "درمان حمایتی و کنترل ناقل (پشه)؛ فاقد درمان ضدویروسی اختصاصی", en: "Supportive management & mosquito vector control" }
         ]
       },
@@ -617,7 +617,7 @@ window.VIRO_MINDMAPS = {
       },
       {
         color: "#8f4a3f",
-        titleFa: "سندروم سرخجهٔ مادرزادی (CRS)",
+        titleFa: "سندرم سرخجهٔ مادرزادی (CRS)",
         titleEn: "Congenital Rubella Syndrome",
         items: [
           { fa: "خطر تراتوژنیک بسیار بالا در سه‌ماههٔ اول بارداری (به‌ویژه < ۱۲ هفته)", en: "Highest teratogenic risk in 1st trimester (especially <12 weeks)" },
@@ -665,7 +665,7 @@ window.VIRO_MINDMAPS = {
           { fa: "دنگی (Aedes aegypti): تب استخوان‌شکن؛ عفونت دوم ← ADE ← دنگی شدید/شوک", en: "Dengue (Aedes): breakbone fever; secondary infection → ADE → shock" },
           { fa: "تب زرد (Aedes): یرقان، استفراغ سیاه، اجسام کانسیلمن؛ واکسن زندهٔ 17D", en: "Yellow Fever: jaundice, black vomit, Councilman bodies; 17D vaccine" },
           { fa: "زیکا: انتقال پشه‌ای + جنسی ← میکروسفالی جنینی و گیلن‌باره", en: "Zika: Aedes + sexual spread → congenital microcephaly & GBS" },
-          { fa: "نیل غربی (Culex — پرندگان) و آنسفالیت ژاپنی (Culex — خوک/پرندگان)", en: "West Nile & Japanese Encephalitis (Culex mosquitoes)" }
+          { fa: "نیل غربی (Culex — پرندگان) و انسفالیت ژاپنی (Culex — خوک/پرندگان)", en: "West Nile & Japanese Encephalitis (Culex mosquitoes)" }
         ]
       },
       {
@@ -924,7 +924,7 @@ window.VIRO_MINDMAPS = {
         titleFa: "سیر بالینی و عفونت‌های فرصت‌طلب",
         titleEn: "Clinical Course & OIs",
         items: [
-          { fa: "۱. سندروم رتروویرال حاد (شبیه مونونوکلئوز، ویرمی بسیار بالا) ← ۲. نهفتگی بالینی", en: "1. Acute retroviral syndrome (high viremia) → 2. Clinical latency" },
+          { fa: "۱. سندرم رتروویرال حاد (شبیه مونونوکلئوز، ویرمی بسیار بالا) ← ۲. نهفتگی بالینی", en: "1. Acute retroviral syndrome (high viremia) → 2. Clinical latency" },
           { fa: "۳. AIDS: شمارش CD4 < 200 یا بروز بیماری‌های تعریف‌کنندهٔ ایدز", en: "3. AIDS: CD4 <200/µL or AIDS-defining opportunistic conditions" },
           { fa: "CD4 < 200: پنومونی PCP | < 100: توکسوپلاسموز، کریپتوکوک | < 50: MAC، رتینیت CMV", en: "CD4 <200: PCP | <100: Toxo, Cryptococcus | <50: MAC, CMV retinitis" }
         ]
