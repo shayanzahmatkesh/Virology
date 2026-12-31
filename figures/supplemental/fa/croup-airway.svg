@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" direction="rtl">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbf8"/>
+      <stop offset="100%" stop-color="#eaf1ea"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1f3d29" flood-opacity="0.09"/>
+    </filter>
+    <marker id="flowArrowRtl" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M1,1 L13,7 L1,13 L4,7 Z" fill="#2f6b46"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#2f6b46"/>
+  <text x="800" y="90" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="38" font-weight="800" fill="#1b3022" text-anchor="middle">پاراآنفلوانزا و کروپ (لارنگوتراکئوبرونشیت حاد)</text>
+  <text x="800" y="138" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21" font-weight="500" fill="#4f6354" text-anchor="middle">التهاب و ادم ناحیهٔ ساب‌گلوتیک موجب تنگی راه هوایی فوقانی در کودکان می‌شود</text>
+  <rect x="685" y="158" width="230" height="30" rx="15" fill="#dce8dc"/>  <text x="800" y="179" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="14" font-weight="700" fill="#2f6b46" text-anchor="middle">مسیر مرحله‌به‌مرحله</text>
+  <rect x="1208.0" y="208" width="336.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 1228.0 208.0 H 1524.0 A 20.0 20.0 0 0 1 1544.0 228.0 V 292.0 H 1208.0 V 228.0 A 20.0 20.0 0 0 1 1228.0 208.0 Z" fill="#2f6b46"/>
+  <circle cx="1514.0" cy="250.0" r="16" fill="rgba(255,255,255,0.24)"/>
+  <text x="1514.0" y="256.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">۱</text>
+  <text x="1359.0" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">عفونت تنفس فوقانی</text>
+  <circle cx="1515.0" cy="334.2" r="5" fill="#2f6b46"/>
+  <text x="1498.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ویروس پاراآنفلوانزا (به‌ویژه</text>
+  <text x="1498.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">تیپ ۱ و ۲) شایع‌ترین عامل</text>
+  <text x="1498.0" y="396.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">است</text>
+  <line x1="1230.0" y1="414.4" x2="1522.0" y2="414.4" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1515.0" cy="434.1" r="5" fill="#2f6b46"/>
+  <text x="1498.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">آغاز با آبریزش بینی، تب خفیف</text>
+  <text x="1498.0" y="468.1" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">و علائم سرماخوردگی</text>
+  <line x1="1200.0" y1="499.0" x2="1170.0" y2="499.0" stroke="#2f6b46" stroke-width="4" stroke-linecap="round" marker-end="url(#flowArrowRtl)"/>
+  <rect x="824.0" y="208" width="336.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 844.0 208.0 H 1140.0 A 20.0 20.0 0 0 1 1160.0 228.0 V 292.0 H 824.0 V 228.0 A 20.0 20.0 0 0 1 844.0 208.0 Z" fill="#7d6a22"/>
+  <circle cx="1130.0" cy="250.0" r="16" fill="rgba(255,255,255,0.24)"/>
+  <text x="1130.0" y="256.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">۲</text>
+  <text x="975.0" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">ادم ساب‌گلوتیک</text>
+  <circle cx="1131.0" cy="334.2" r="5" fill="#7d6a22"/>
+  <text x="1114.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">التهاب حنجره و نای زیر</text>
+  <text x="1114.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">تارهای صوتی (باریک‌ترین بخش</text>
+  <text x="1114.0" y="396.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">راه هوایی کودک)</text>
+  <line x1="846.0" y1="414.4" x2="1138.0" y2="414.4" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1131.0" cy="434.1" r="5" fill="#7d6a22"/>
+  <text x="1114.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ایجاد نمای کلاسیک «علامت</text>
+  <text x="1114.0" y="468.1" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">مناره» (Steeple sign) در</text>
+  <text x="1114.0" y="495.9" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">گرافی گردن</text>
+  <line x1="816.0" y1="499.0" x2="786.0" y2="499.0" stroke="#2f6b46" stroke-width="4" stroke-linecap="round" marker-end="url(#flowArrowRtl)"/>
+  <rect x="440.0" y="208" width="336.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 460.0 208.0 H 756.0 A 20.0 20.0 0 0 1 776.0 228.0 V 292.0 H 440.0 V 228.0 A 20.0 20.0 0 0 1 460.0 208.0 Z" fill="#8f4a3f"/>
+  <circle cx="746.0" cy="250.0" r="16" fill="rgba(255,255,255,0.24)"/>
+  <text x="746.0" y="256.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">۳</text>
+  <text x="591.0" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">تظاهرات بالینی</text>
+  <circle cx="747.0" cy="334.2" r="5" fill="#8f4a3f"/>
+  <text x="730.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">سرفهٔ پارس‌مانند (Barking</text>
+  <text x="730.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">cough) و گرفتگی صدا</text>
+  <line x1="462.0" y1="386.7" x2="754.0" y2="386.7" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="747.0" cy="406.4" r="5" fill="#8f4a3f"/>
+  <text x="730.0" y="412.6" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">استریدور دمی (به‌ویژه</text>
+  <text x="730.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">شب‌هنگام و هنگام گریه)</text>
+  <line x1="432.0" y1="499.0" x2="402.0" y2="499.0" stroke="#2f6b46" stroke-width="4" stroke-linecap="round" marker-end="url(#flowArrowRtl)"/>
+  <rect x="56.0" y="208" width="336.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 76.0 208.0 H 372.0 A 20.0 20.0 0 0 1 392.0 228.0 V 292.0 H 56.0 V 228.0 A 20.0 20.0 0 0 1 76.0 208.0 Z" fill="#2b5c8f"/>
+  <circle cx="362.0" cy="250.0" r="16" fill="rgba(255,255,255,0.24)"/>
+  <text x="362.0" y="256.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">۴</text>
+  <text x="207.0" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">درمان حمایتی</text>
+  <circle cx="363.0" cy="334.2" r="5" fill="#2b5c8f"/>
+  <text x="346.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">آرام‌کردن کودک، اکسیژن و</text>
+  <text x="346.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">تجویز دگزامتازون (کاهش ادم)</text>
+  <line x1="78.0" y1="386.7" x2="370.0" y2="386.7" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="363.0" cy="406.4" r="5" fill="#2b5c8f"/>
+  <text x="346.0" y="412.6" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">اپی‌نفرین نبولایزشده در</text>
+  <text x="346.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">موارد متوسط تا شدید</text>
+  <text x="800" y="858" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#6b7f70" text-anchor="middle">پورتال جامع ویروس‌شناسی پزشکی  •  دانشگاه علوم پزشکی سمنان</text>
+</svg>

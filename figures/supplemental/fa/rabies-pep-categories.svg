@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" direction="rtl">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbf8"/>
+      <stop offset="100%" stop-color="#eaf1ea"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1f3d29" flood-opacity="0.09"/>
+    </filter>
+    <marker id="flowArrowRtl" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M1,1 L13,7 L1,13 L4,7 Z" fill="#2f6b46"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#2f6b46"/>
+  <text x="800" y="90" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="38" font-weight="800" fill="#1b3022" text-anchor="middle">پروتکل سازمان جهانی بهداشت برای پیشگیری پس از تماس هاری (PEP)</text>
+  <text x="800" y="138" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="21" font-weight="500" fill="#4f6354" text-anchor="middle">شست‌وشوی فوری ۱۵ دقیقه‌ای زخم همراه با واکسن و ایمونوگلوبولین (RIG) بر اساس ردهٔ تماس</text>
+  <rect x="685" y="158" width="230" height="30" rx="15" fill="#dce8dc"/>  <text x="800" y="179" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="14" font-weight="700" fill="#2f6b46" text-anchor="middle">نمای مقایسه‌ای</text>
+  <rect x="1193.0" y="208" width="351.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 1213.0 208.0 H 1524.0 A 20.0 20.0 0 0 1 1544.0 228.0 V 292.0 H 1193.0 V 228.0 A 20.0 20.0 0 0 1 1213.0 208.0 Z" fill="#2f6b46"/>
+  <text x="1368.5" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">ردهٔ I (بدون خطر)</text>
+  <circle cx="1515.0" cy="334.2" r="5" fill="#2f6b46"/>
+  <text x="1498.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">لمس یا غذا دادن به حیوان؛</text>
+  <text x="1498.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">لیسیدن پوست کاملاً سالم</text>
+  <line x1="1215.0" y1="386.7" x2="1522.0" y2="386.7" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1515.0" cy="406.4" r="5" fill="#2f6b46"/>
+  <text x="1498.0" y="412.6" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">شست‌وشوی سادهٔ پوست با آب و</text>
+  <text x="1498.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">صابون</text>
+  <line x1="1215.0" y1="458.8" x2="1522.0" y2="458.8" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1515.0" cy="478.5" r="5" fill="#2f6b46"/>
+  <text x="1498.0" y="484.8" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">نیازی به واکسن هاری و</text>
+  <text x="1498.0" y="512.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ایمونوگلوبولین (RIG) نیست</text>
+  <rect x="814.0" y="208" width="351.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 834.0 208.0 H 1145.0 A 20.0 20.0 0 0 1 1165.0 228.0 V 292.0 H 814.0 V 228.0 A 20.0 20.0 0 0 1 834.0 208.0 Z" fill="#7d6a22"/>
+  <text x="989.5" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">ردهٔ II (خطر متوسط)</text>
+  <circle cx="1136.0" cy="334.2" r="5" fill="#7d6a22"/>
+  <text x="1119.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">گازگرفتگی سطحی یا خراش خفیف</text>
+  <text x="1119.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">بدون خونریزی</text>
+  <line x1="836.0" y1="386.7" x2="1143.0" y2="386.7" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1136.0" cy="406.4" r="5" fill="#7d6a22"/>
+  <text x="1119.0" y="412.6" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">شست‌وشوی فوری ۱۵ دقیقه‌ای با</text>
+  <text x="1119.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">آب و صابون فراوان و بتادین</text>
+  <line x1="836.0" y1="458.8" x2="1143.0" y2="458.8" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="1136.0" cy="478.5" r="5" fill="#7d6a22"/>
+  <text x="1119.0" y="484.8" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">تزریق فوری نوبت‌های کامل</text>
+  <text x="1119.0" y="512.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">واکسن هاری (بدون RIG در فرد</text>
+  <text x="1119.0" y="540.3" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">سالم)</text>
+  <rect x="435.0" y="208" width="351.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 455.0 208.0 H 766.0 A 20.0 20.0 0 0 1 786.0 228.0 V 292.0 H 435.0 V 228.0 A 20.0 20.0 0 0 1 455.0 208.0 Z" fill="#8f4a3f"/>
+  <text x="610.5" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">ردهٔ III (خطر شدید)</text>
+  <circle cx="757.0" cy="334.2" r="5" fill="#8f4a3f"/>
+  <text x="740.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">گزش عمیق/خونریزی‌دهنده،</text>
+  <text x="740.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">آلودگی مخاطی یا هرگونه تماس</text>
+  <text x="740.0" y="396.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">با خفاش</text>
+  <line x1="457.0" y1="414.4" x2="764.0" y2="414.4" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="757.0" cy="434.1" r="5" fill="#8f4a3f"/>
+  <text x="740.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">شست‌وشوی فوری و کامل زخم؛</text>
+  <text x="740.0" y="468.1" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">پرهیز از بخیهٔ اولیه در صورت</text>
+  <text x="740.0" y="495.9" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">امکان</text>
+  <line x1="457.0" y1="514.3" x2="764.0" y2="514.3" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="757.0" cy="534.0" r="5" fill="#8f4a3f"/>
+  <text x="740.0" y="540.3" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">تزریق هم‌زمان واکسن هاری +</text>
+  <text x="740.0" y="568.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">ایمونوگلوبولین (RIG) در</text>
+  <text x="740.0" y="595.8" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">اطراف زخم</text>
+  <rect x="56.0" y="208" width="351.0" height="582" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2" filter="url(#cardShadow)"/>
+  <path d="M 76.0 208.0 H 387.0 A 20.0 20.0 0 0 1 407.0 228.0 V 292.0 H 56.0 V 228.0 A 20.0 20.0 0 0 1 76.0 208.0 Z" fill="#2b5c8f"/>
+  <text x="231.5" y="257.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">قواعد کلیدی بالینی</text>
+  <circle cx="378.0" cy="334.2" r="5" fill="#2b5c8f"/>
+  <text x="361.0" y="340.5" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">هرگز واکسن و RIG در یک سرنگ</text>
+  <text x="361.0" y="368.2" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">یا یک محل آناتومیک تزریق</text>
+  <text x="361.0" y="396.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">نشوند</text>
+  <line x1="78.0" y1="414.4" x2="385.0" y2="414.4" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="378.0" cy="434.1" r="5" fill="#2b5c8f"/>
+  <text x="361.0" y="440.4" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">محل تزریق واکسن: عضلهٔ</text>
+  <text x="361.0" y="468.1" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">دلتوئید (هرگز عضلهٔ</text>
+  <text x="361.0" y="495.9" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">گلوتئال!)</text>
+  <line x1="78.0" y1="514.3" x2="385.0" y2="514.3" stroke="#edf3ed" stroke-width="1.5"/>
+  <circle cx="378.0" cy="534.0" r="5" fill="#2b5c8f"/>
+  <text x="361.0" y="540.3" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">پس از بروز علائم بالینی</text>
+  <text x="361.0" y="568.0" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">هاری، بیماری تقریباً ۱۰۰٪</text>
+  <text x="361.0" y="595.8" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#1f2e24" text-anchor="start" direction="rtl">کشنده است</text>
+  <text x="800" y="858" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#6b7f70" text-anchor="middle">پورتال جامع ویروس‌شناسی پزشکی  •  دانشگاه علوم پزشکی سمنان</text>
+</svg>

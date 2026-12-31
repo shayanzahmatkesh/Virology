@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbf8"/>
+      <stop offset="100%" stop-color="#eaf1ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#2f6b46"/>
+  <text x="800" y="82" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="38" font-weight="800" text-anchor="middle" fill="#1b3022">HEPATITIS B SEROLOGY: ACUTE RESOLVING VS CHRONIC INFECTION</text>
+  <text x="800" y="126" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="500" text-anchor="middle" fill="#4f6354">Key exam distinction: Window Period (IgM anti-HBc only) vs Chronic persistence (HBsAg+ &gt; 6 months)</text>
+
+  <!-- LEFT PANEL: ACUTE HBV -->
+  <rect x="56" y="165" width="724" height="635" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2"/>
+  <path d="M 76 165 H 760 A 20 20 0 0 1 780 185 V 235 H 56 V 185 A 20 20 0 0 1 76 165 Z" fill="#2f6b46"/>
+  <text x="418" y="209" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#ffffff">ACUTE RESOLVING HBV (WITH WINDOW PERIOD)</text>
+
+  <!-- Window shading -->
+  <rect x="435" y="270" width="90" height="390" fill="#e9a23b" fill-opacity="0.16"/>
+  <text x="480" y="294" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" fill="#8c580a">WINDOW</text>
+  <text x="480" y="312" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#8c580a">IgM anti-HBc+</text>
+
+  <line x1="125" y1="660" x2="735" y2="660" stroke="#364a3c" stroke-width="3"/>
+  <line x1="125" y1="660" x2="125" y2="270" stroke="#364a3c" stroke-width="3"/>
+  <!-- HBsAg -->
+  <path d="M 135 655 C 185 645, 220 355, 290 340 C 350 330, 395 495, 435 652" fill="none" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+  <!-- IgM anti-HBc -->
+  <path d="M 250 655 C 310 640, 360 390, 445 380 C 515 375, 575 560, 640 655" fill="none" stroke="#d98218" stroke-width="6" stroke-linecap="round"/>
+  <!-- Total / IgG anti-HBc -->
+  <path d="M 270 656 C 360 645, 430 435, 535 420 L 725 420" fill="none" stroke="#6f42c1" stroke-width="5" stroke-dasharray="10 6" stroke-linecap="round"/>
+  <!-- Anti-HBs -->
+  <path d="M 520 655 C 565 640, 605 400, 665 345 L 725 345" fill="none" stroke="#2563a6" stroke-width="6" stroke-linecap="round"/>
+
+  <text x="270" y="325" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" fill="#c0392b">HBsAg</text>
+  <text x="615" y="330" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" fill="#2563a6">Anti-HBs (Recovery)</text>
+  <text x="545" y="408" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#6f42c1">IgG anti-HBc</text>
+
+  <text x="210" y="690" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#4f6354">Weeks 4–12</text>
+  <text x="480" y="690" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#4f6354">Months 4–6</text>
+  <text x="675" y="690" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#4f6354">&gt; 6 Months</text>
+  <rect x="90" y="715" width="656" height="62" rx="12" fill="#f1f7f2" stroke="#cfe0d1" stroke-width="1.5"/>
+  <text x="418" y="742" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2e24">Recovery marker: Anti-HBs (+) + IgG anti-HBc (+), HBsAg (−)</text>
+  <text x="418" y="764" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#4f6354">Vaccination marker: Anti-HBs (+) ONLY (anti-HBc negative)</text>
+
+  <!-- RIGHT PANEL: CHRONIC HBV -->
+  <rect x="820" y="165" width="724" height="635" rx="20" fill="#ffffff" stroke="#d0ddd0" stroke-width="2"/>
+  <path d="M 840 165 H 1524 A 20 20 0 0 1 1544 185 V 235 H 820 V 185 A 20 20 0 0 1 840 165 Z" fill="#8f4a3f"/>
+  <text x="1182" y="209" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#ffffff">CHRONIC HBV INFECTION (HBsAg+ &gt; 6 MONTHS)</text>
+
+  <line x1="1200" y1="270" x2="1200" y2="660" stroke="#8f4a3f" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1208" y="294" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" fill="#8f4a3f">6-Month Cutoff</text>
+
+  <line x1="889" y1="660" x2="1499" y2="660" stroke="#364a3c" stroke-width="3"/>
+  <line x1="889" y1="660" x2="889" y2="270" stroke="#364a3c" stroke-width="3"/>
+  <!-- Persistent HBsAg -->
+  <path d="M 899 655 C 945 640, 985 335, 1065 335 L 1490 340" fill="none" stroke="#c0392b" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- IgM anti-HBc fades -->
+  <path d="M 1010 655 C 1065 640, 1110 425, 1180 420 C 1245 420, 1295 575, 1360 655" fill="none" stroke="#d98218" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- IgG anti-HBc persists -->
+  <path d="M 1025 656 C 1100 645, 1170 430, 1270 415 L 1490 415" fill="none" stroke="#6f42c1" stroke-width="5.5" stroke-dasharray="10 6" stroke-linecap="round"/>
+  <!-- Anti-HBs absent -->
+  <line x1="900" y1="652" x2="1490" y2="652" stroke="#2563a6" stroke-width="3" stroke-dasharray="5 6"/>
+
+  <text x="1080" y="320" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" fill="#c0392b">HBsAg (Persists &gt; 6 mo)</text>
+  <text x="1310" y="402" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#6f42c1">IgG anti-HBc (+)</text>
+  <text x="1370" y="640" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#2563a6">Anti-HBs (−)</text>
+
+  <text x="980" y="690" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#4f6354">Acute Phase</text>
+  <text x="1200" y="690" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#4f6354">Month 6</text>
+  <text x="1410" y="690" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#4f6354">Years (Chronic)</text>
+  <rect x="854" y="715" width="656" height="62" rx="12" fill="#fdf3f1" stroke="#e4c2bc" stroke-width="1.5"/>
+  <text x="1182" y="742" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#5c2118">Chronic HBV: HBsAg (+) &gt; 6 mo, IgG anti-HBc (+), Anti-HBs (−)</text>
+  <text x="1182" y="764" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#6e3b33">High infectivity when HBeAg (+) and high HBV DNA viral load</text>
+
+  <text x="800" y="858" font-family="Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#6b7f70">MEDICAL VIROLOGY PORTAL  •  EDUCATIONAL SCHEMATIC  •  SEMUMS</text>
+</svg>
