@@ -1435,6 +1435,8 @@
     if (pdfCard && mod) {
       const num = Number(mod.number || String(mod.id || '').replace(/\D/g, '')) || 1;
       pdfCard.setAttribute('href', 'exports/virology-ch' + String(num).padStart(2, '0') + '.pdf');
+      const hdrPdf = document.getElementById('chapterPdfLink');
+      if (hdrPdf) hdrPdf.setAttribute('href', 'exports/virology-ch' + String(num).padStart(2, '0') + '.pdf');
     }
     $('#moduleFooterText').innerHTML = `
       <span class="lang-fa">${mod.titleFa} • استاد: ${PORTAL_INSTRUCTOR_FA} • نویسندگان: ${PORTAL_AUTHORS_FA}</span>
