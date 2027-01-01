@@ -7,10 +7,9 @@
   <meta name="description" content="پورتال جامع و دوزبانهٔ ویروس‌شناسی پزشکی — استاد: دکتر هادی غفاری | نویسندگان: شایان زحمت‌کش، ستایش جاویدپور — دانشگاه علوم پزشکی سمنان">
   <title>پورتال جامع ویروس‌شناسی پزشکی | Medical Virology Portal</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='18' fill='%232f6b46'/%3E%3Cg stroke='%23f7fbf6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 6v8m0 36v8M6 32h8m36 0h8M14 14l6 6m24 24 6 6M14 50l6-6m24-24 6-6'/%3E%3C/g%3E%3Ccircle cx='26' cy='28' r='3' fill='%23f7fbf6'/%3E%3Ccircle cx='38' cy='31' r='3' fill='%23f7fbf6'/%3E%3Ccircle cx='30' cy='40' r='3' fill='%23f7fbf6'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link href="css/vazirmatn-local.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/annotation.css">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/flashcards.css">
   <link rel="stylesheet" href="css/font-scale.css">
@@ -44,6 +43,8 @@
       startup: { typeset: false }
     };
   </script>
+  <link rel="stylesheet" href="css/v3.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 <body class="on-home">
 
@@ -118,6 +119,7 @@
         <a class="action-pill-btn" href="flashcards.html" title="فلش‌کارت‌های مرور فاصله‌دار / Spaced-repetition flashcards"><span>🃏</span><span class="btn-label lang-fa">فلش‌کارت</span><span class="btn-label lang-en">Flashcards</span></a>
         <a class="action-pill-btn" href="videos.html" title="ویدیوهای آموزشی / Videos"><span>🎬</span><span class="btn-label lang-fa">ویدیوها</span><span class="btn-label lang-en">Videos</span></a>
         <a class="action-pill-btn games-header-btn" href="games.html" title="اتاق بازی / Games room"><span>🎲</span><span class="btn-label lang-fa">اتاق بازی</span><span class="btn-label lang-en">Games</span></a>
+        <a class="action-pill-btn" href="mindmap.html" title="نقشهٔ ذهنی / Mindmap"><span>🧠</span><span class="btn-label lang-fa">نقشهٔ ذهنی</span><span class="btn-label lang-en">Mindmap</span></a>
         <button id="toggleStudyBarBtn" class="action-pill-btn module-only-ctrl" type="button" title="ابزارهای مطالعه / Study Tools">
           <span>🖍</span>
           <span class="btn-label lang-fa">مطالعه</span>
@@ -256,34 +258,20 @@
     </div>
 
     <!-- 16 THEMATIC MODULE CARDS (rendered by app.js) -->
-    <div class="portal-pdf-grid" id="unifiedExports">
-          <a href="exports/virology_handout_fa.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">جزوه بدون سؤالات</span><span class="lang-en">Handout Only</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF استودیو • فهرست کلیک‌پذیر</span><span class="lang-en">Studio PDF • Clickable TOC</span></span></a>
-          <a href="exports/virology_complete_guide_fa.pdf" download class="pdf-dl-btn is-primary"><span class="pdf-dl-title"><span class="lang-fa">جزوه کامل + بانک سؤالات</span><span class="lang-en">Complete Guide + Quiz</span></span><span class="pdf-dl-meta"><span class="lang-fa">۲۸۰ سؤال با پاسخنامهٔ تشریحی</span><span class="lang-en">280 questions with keys</span></span></a>
-          <a href="exports/virology_questions_fa.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">فقط بانک سؤالات + پاسخنامه</span><span class="lang-en">Questions &amp; Key</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF استودیو</span><span class="lang-en">Studio PDF</span></span></a>
-          <a href="flashcards.html" class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🃏 فلش‌کارت تعاملی</span><span class="lang-en">🃏 Flashcards</span></span><span class="pdf-dl-meta"><span class="lang-fa">۲۸۰ سؤال + خلاصه‌ها • SM-2</span><span class="lang-en">280 questions + summaries • SM-2</span></span></a>
-          <a href="games.html" class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🎲 اتاق بازی</span><span class="lang-en">🎲 Games Room</span></span><span class="pdf-dl-meta"><span class="lang-fa">شطرنج، تخته‌نرد، منچ و مار و پله</span><span class="lang-en">Chess, backgammon, ludo, snakes</span></span></a>
-          <a href="exports/virology-ch01.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱: مبانی ویروس‌شناسی ۱: ماهیت، ساختار، طبقه‌بندی و تکثیر</span><span class="lang-en">🦠 Module 1: Virology Foundations I — Nature, Structure, Taxonomy &amp; Replication</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch02.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۲: مبانی ویروس‌شناسی ۲: بیماری‌زایی، ایمنی، تشخیص، درمان و واکسن</span><span class="lang-en">🦠 Module 2: Virology Foundations II — Pathogenesis, Immunity, Diagnosis, Antivirals &amp; Vaccines</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch03.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۳: هرپس‌ویریده: HSV، VZV، EBV، CMV و HHV-6/7/8</span><span class="lang-en">🦠 Module 3: Herpesviridae — HSV, VZV, EBV, CMV &amp; HHV-6/7/8</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch04.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۴: پاپیلوما و پولیوما ویروس‌ها</span><span class="lang-en">🦠 Module 4: Papillomaviruses &amp; Polyomaviruses</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch05.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۵: پاروویروس‌ها و آدنوویروس‌ها</span><span class="lang-en">🦠 Module 5: Parvoviruses &amp; Adenoviruses</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch06.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۶: پاکس‌ویروس‌ها: آبله، واکسینیا، آبلهٔ میمون و مولوسکوم</span><span class="lang-en">🦠 Module 6: Poxviruses: Smallpox, Vaccinia, Mpox &amp; Molluscum</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch07.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۷: آنفلوانزا: اورتومیکسوویریده، دریفت و شیفت آنتی‌ژنی</span><span class="lang-en">🦠 Module 7: Influenza — Orthomyxoviridae, Antigenic Drift &amp; Shift</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch08.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۸: پارامیکسوویریده و پنوموویریده: سرخک، اوریون، پاراآنفلوانزا و RSV</span><span class="lang-en">🦠 Module 8: Paramyxoviridae &amp; Pneumoviridae — Measles, Mumps, Parainfluenza &amp; RSV</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch09.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۹: کروناویریده: SARS، MERS و کووید ۱۹</span><span class="lang-en">🦠 Module 9: Coronaviridae — SARS, MERS &amp; COVID-19</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch10.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۰: آلفاویروس‌ها (Togaviridae) و ویروس سرخجه (Matonaviridae)</span><span class="lang-en">🦠 Module 10: Alphaviruses (Togaviridae) &amp; Rubella Virus (Matonaviridae)</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch11.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۱: آربوویروس‌ها و تب‌های خونریزی‌دهندهٔ ویروسی</span><span class="lang-en">🦠 Module 11: Arboviruses &amp; Viral Hemorrhagic Fevers</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch12.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۲: رابدوویریده: هاری</span><span class="lang-en">🦠 Module 12: Rhabdoviridae — Rabies</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch13.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۳: گاستروانتریت ویروسی، روتاویروس و پیکورناویروس‌ها</span><span class="lang-en">🦠 Module 13: Viral Gastroenteritis, Rotavirus &amp; Picornaviruses</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch14.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۴: هپاتیت‌های ویروسی: A، B، C، D و E</span><span class="lang-en">🦠 Module 14: Viral Hepatitis — HAV, HBV, HCV, HDV &amp; HEV</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch15.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۵: رتروویروس‌ها و HIV/AIDS</span><span class="lang-en">🦠 Module 15: Retroviruses &amp; HIV/AIDS</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-<a href="exports/virology-ch16.pdf" download class="pdf-dl-btn"><span class="pdf-dl-title"><span class="lang-fa">🦠 مبحث ۱۶: تشخیص آزمایشگاهی عفونت‌های ویروسی</span><span class="lang-en">🦠 Module 16: Laboratory Diagnosis of Viral Infections</span></span><span class="pdf-dl-meta"><span class="lang-fa">PDF مبحث (با سؤالات و پاسخنامه)</span><span class="lang-en">Module PDF (with Q&amp;A)</span></span></a>
-        </div>
+
     <div id="portalModulesGrid" class="portal-active-grid"></div>
+    <section class="v3-downloads" aria-label="دانلودها و ابزارهای مطالعه">
+      <div class="v3-downloads-head">
+        <h2><span class="lang-fa">⬇️ دانلودها و ابزارهای مطالعه</span><span class="lang-en">⬇️ Downloads &amp; Study Tools</span></h2>
+        <p><span class="lang-fa">PDF هر مبحث داخل کارت همان مبحث است (دکمهٔ 🖨️ PDF / چاپ).</span><span class="lang-en">Each module PDF is inside its own module card (🖨️ button).</span></p>
+      </div>
+      <div class="v3-card-grid"><a class="v3-card is-primary" href="exports/virology_complete_guide_fa.pdf" download><span class="v3-card-icon" aria-hidden="true">📘</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">جزوهٔ کامل + بانک سؤالات</span><span class="lang-en">Complete Guide + Question Bank</span></span><span class="v3-card-meta"><span class="lang-fa">همهٔ ۱۶ مبحث • ۲۸۰ سؤال با پاسخنامهٔ تشریحی</span><span class="lang-en">All 16 modules • 280 questions with keys</span></span></span></a><a class="v3-card" href="exports/virology_handout_fa.pdf" download><span class="v3-card-icon" aria-hidden="true">📄</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">جزوه بدون سؤالات</span><span class="lang-en">Handout Only</span></span><span class="v3-card-meta"><span class="lang-fa">PDF استودیو • فهرست کلیک‌پذیر</span><span class="lang-en">Studio PDF • Clickable TOC</span></span></span></a><a class="v3-card" href="exports/virology_questions_fa.pdf" download><span class="v3-card-icon" aria-hidden="true">📝</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">فقط بانک سؤالات + پاسخنامه</span><span class="lang-en">Questions &amp; Answer Key</span></span><span class="v3-card-meta"><span class="lang-fa">PDF استودیو</span><span class="lang-en">Studio PDF</span></span></span></a><a class="v3-card" href="https://github.com/shayanzahmatkesh/Virology/releases" target="_blank" rel="noopener noreferrer"><span class="v3-card-icon" aria-hidden="true">📦</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">دانلود آفلاین کل سایت (ZIP)</span><span class="lang-en">Offline Site ZIP</span></span><span class="v3-card-meta"><span class="lang-fa">از GitHub Releases</span><span class="lang-en">via GitHub Releases</span></span></span></a><a class="v3-card" href="flashcards.html"><span class="v3-card-icon" aria-hidden="true">🃏</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">فلش‌کارت تعاملی</span><span class="lang-en">Interactive Flashcards</span></span><span class="v3-card-meta"><span class="lang-fa">۲۸۰ سؤال + خلاصه‌ها • SM-2</span><span class="lang-en">280 questions + summaries • SM-2</span></span></span></a><a class="v3-card" href="games.html"><span class="v3-card-icon" aria-hidden="true">🎲</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">اتاق بازی</span><span class="lang-en">Games Room</span></span><span class="v3-card-meta"><span class="lang-fa">شطرنج، تخته‌نرد، منچ و مار و پله</span><span class="lang-en">Chess, backgammon, ludo &amp; snakes</span></span></span></a><a class="v3-card" href="videos.html"><span class="v3-card-icon" aria-hidden="true">🎬</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">ویدیوهای آموزشی</span><span class="lang-en">Educational Videos</span></span><span class="v3-card-meta"><span class="lang-fa">ویدیوهای منتخب هر مبحث</span><span class="lang-en">Curated videos per module</span></span></span></a><a class="v3-card" href="mindmap.html"><span class="v3-card-icon" aria-hidden="true">🧠</span><span class="v3-card-body"><span class="v3-card-title"><span class="lang-fa">نقشهٔ ذهنی</span><span class="lang-en">Mindmap</span></span><span class="v3-card-meta"><span class="lang-fa">مایندمپ تعاملی مباحث</span><span class="lang-en">Interactive module mindmaps</span></span></span></a></div>
+    </section>
+
 
     <footer class="atlas-footer" style="margin-top:2.2rem">
       <div>
-        <span class="lang-fa">پورتال جامع ویروس‌شناسی پزشکی • استاد: دکتر هادی غفاری • نویسندگان: شایان زحمت‌کش، ستایش جاویدپور</span>
+        <span class="lang-fa">پورتال جامع ویروس‌شناسی پزشکی • استاد: دکتر هادی غفاری • نویسندگان: شایان زحمت‌کش، ستایش جاویدپور</span> <a href="https://t.me/semums_med59jozve" target="_blank" rel="noopener noreferrer" class="footer-tg-link"><span dir="ltr">@semums_med59jozve</span></a>
         <span class="lang-en">Medical Virology Portal • Instructor: Dr. Hadi Ghaffari • Authors: Shayan Zahmatkesh, Setayesh Javidpour</span>
       </div>
       <span style="font-family:var(--font-en);font-size:0.78rem">SEMUMS • Medical Virology</span>
@@ -364,10 +352,37 @@
               <span class="lang-en">Interactive mindmap with PNG, PDF &amp; Word (A4 landscape) export</span>
             </span>
           </a>
+          <a href="#ne-videos-section" id="qnavVideoCard" class="quick-nav-card video-card">
+            <div class="qnav-top">
+              <strong class="qnav-title"><span class="lang-fa">🎬 ویدیوهای آموزشی</span><span class="lang-en">🎬 Educational Videos</span></strong>
+              <span id="qnavVideoBadge" class="qnav-badge"></span>
+            </div>
+            <span class="qnav-sub">
+              <span class="lang-fa">ویدیوهای منتخب یوتیوب مرتبط با همین مبحث</span>
+              <span class="lang-en">Curated YouTube videos for this module</span>
+            </span>
+          </a>
+          <a id="qnavPdfCard" href="exports/virology-ch01.pdf" download class="quick-nav-card pdf-card">
+            <div class="qnav-top"><strong class="qnav-title"><span class="lang-fa">🖨️ چاپ / PDF این مبحث</span><span class="lang-en">🖨️ Print / Module PDF</span></strong><span class="qnav-badge"><span class="lang-fa">A4</span><span class="lang-en">A4</span></span></div>
+            <span class="qnav-sub"><span class="lang-fa">نسخهٔ چاپی همین مبحث با خلاصه، سؤالات و پاسخنامه و فهرست کلیک‌پذیر</span><span class="lang-en">Print-ready PDF of this module with summary, questions, answer key and clickable TOC</span></span>
+          </a>
         </nav>
       </section>
 
       <div id="atlasContent" class="atlas-content"></div>
+
+      <!-- YOUTUBE EDUCATIONAL ANIMATIONS SECTION -->
+      <section id="ne-videos-section" class="atlas-special-section videos-section" aria-label="ویدیوها و انیمیشن‌های آموزشی یوتیوب">
+        <div class="special-section-header">
+          <div>
+            <span class="special-badge cyan"><span class="lang-fa">ویدیوهای آموزشی یوتیوب</span><span class="lang-en">YouTube Educational Videos</span></span>
+            <h2 class="special-title-fa lang-fa">انیمیشن‌ها و ویدیوهای آموزشی مرتبط با این فصل</h2>
+            <p class="special-title-en lang-en">Curated Educational Animations &amp; Video Lectures</p>
+          </div>
+          <a href="#ne-summary-section" class="action-pill-btn"><span>⚡</span><span class="lang-fa">خلاصهٔ شب‌امتحانی</span><span class="lang-en">High-Yield Summary</span></a>
+        </div>
+        <div id="youtubeGridContainer" class="yt-grid"></div>
+      </section>
 
       <!-- HIGH-YIELD SUMMARY SECTION -->
       <section id="ne-summary-section" class="atlas-special-section" aria-label="خلاصهٔ جامع امتحانی">
@@ -424,7 +439,7 @@
       </section>
 
       <footer class="atlas-footer">
-        <span id="moduleFooterText"></span>
+        <span id="moduleFooterText"></span> <a href="https://t.me/semums_med59jozve" target="_blank" rel="noopener noreferrer" class="footer-tg-link"><span dir="ltr">@semums_med59jozve</span></a>
         <button id="backToTopBtn" type="button" class="back-to-top-btn">
           <span class="lang-fa">بازگشت به بالا ↑</span>
           <span class="lang-en">Back to Top ↑</span>
@@ -485,5 +500,9 @@ window.PORTAL_MODULES = window.PORTAL_MODULES || {};</script>
   <script>window.GI_MODULES = window.GI_MODULES || [];</script>
   <script src="js/app.js"></script>
   <script src="js/flashcards.js"></script>
+  <script>window.V3_CONFIG={pdfPrefix:"virology",snowKey:"virology_snow_mode"};</script>
+  <script src="js/v3.js"></script>
+  <script src="js/fig-refs.js"></script>
+<script src="js/annotation.js"></script>
 </body>
 </html>

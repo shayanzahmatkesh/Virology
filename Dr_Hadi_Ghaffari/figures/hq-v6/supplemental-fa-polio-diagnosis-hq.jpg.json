@@ -1,0 +1,10 @@
+{
+ "kind": "fix2-missing",
+ "old": "figures/supplemental/fa/polio-diagnosis.svg",
+ "old_dims": "SVG vector (self-made)",
+ "new": "figures/hq-v6/supplemental-fa-polio-diagnosis-hq.jpg",
+ "new_dims": "1600x1130",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Inactivated-poliovirus-vaccine-immunization-schedule.svg",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Inactivated-poliovirus-vaccine-immunization-schedule.svg/1920px-Inactivated-poliovirus-vaccine-immunization-schedule.svg.png",
+ "commons_title": "File:Inactivated-poliovirus-vaccine-immunization-schedule.svg"
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/lectures/mod3/hsv-hsv12-01.jpg",
+ "old_dims": "676x366",
+ "new": "figures/hq-v6/lectures-mod3-hsv-hsv12-01-hq.jpg",
+ "new_dims": "793x592",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Herpes_labialis.jpg",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Herpes_labialis.jpg",
+ "commons_title": "File:Herpes labialis.jpg"
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "fix-missing",
+ "old": "figures/lectures/mod4/pvm-polyoma-disease-01.jpg",
+ "old_dims": "504x361",
+ "new": "figures/hq-v6/lectures-mod4-pvm-polyoma-disease-01-hq.jpg",
+ "new_dims": "1600x1149",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Polyomavirus.jpg",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Polyomavirus.jpg/1920px-Polyomavirus.jpg",
+ "commons_title": "File:Polyomavirus.jpg"
+}

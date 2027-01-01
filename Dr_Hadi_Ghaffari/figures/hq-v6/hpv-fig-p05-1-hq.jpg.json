@@ -1,0 +1,10 @@
+{
+ "kind": "fallback2",
+ "old": "figures/hpv/fig_p05_1.png",
+ "old_dims": "533x211",
+ "new": "figures/hq-v6/hpv-fig-p05-1-hq.jpg",
+ "new_dims": "1393x1441",
+ "source_page": "https://commons.wikimedia.org/wiki/File:HPV-16_genome_organization.png",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/e/e7/HPV-16_genome_organization.png",
+ "commons_title": "File:HPV-16 genome organization.png"
+}

@@ -1419,3 +1419,18 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
   height: 100%;
   cursor: pointer;
 }
+
+/* v4: merged annotation layer replaces legacy study toolbar */
+#toggleStudyBarBtn,#studyToolbar{display:none!important}
+
+/* v4 gallery equality */
+.figure-source-link { display: inline-block; margin-inline-start: .5rem; color: var(--accent); }
+
+/* v9: inline semantic figures + inline refs */
+.topic-figure{width:min(100%,700px);margin:.35rem auto 1rem;padding:.5rem .6rem .4rem;border:1px solid var(--border,#d8dee9);border-radius:14px;background:var(--surface,#fff);text-align:center;break-inside:avoid;page-break-inside:avoid}
+.topic-figure img{max-width:100%;max-height:460px;width:auto;height:auto;object-fit:contain;border-radius:8px}
+.topic-figure figcaption{margin-top:.45rem;font-size:.86rem;line-height:1.9;text-align:justify;text-align-last:right}
+.fig-ref{white-space:nowrap;cursor:pointer;color:var(--accent,#0B8793);font-weight:700;text-decoration:none;border-bottom:1px dotted currentColor}
+.fig-ref:hover{text-decoration:underline}
+.topic-figure.fig-highlight{outline:3px solid var(--accent,#0B8793);outline-offset:3px;transition:outline-color .3s}
+@media (max-width:640px){.topic-figure{width:100%;margin:.8rem 0 1rem}.topic-figure img{max-height:340px}}

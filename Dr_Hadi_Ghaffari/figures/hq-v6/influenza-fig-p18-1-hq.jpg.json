@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/influenza/fig_p18_1.png",
+ "old_dims": "576x441",
+ "new": "figures/hq-v6/influenza-fig-p18-1-hq.jpg",
+ "new_dims": "1600x2570",
+ "source_page": "https://commons.wikimedia.org/wiki/File:AntigenicShift_HiRes.png",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AntigenicShift_HiRes.png/1920px-AntigenicShift_HiRes.png",
+ "commons_title": "File:AntigenicShift HiRes.png"
+}

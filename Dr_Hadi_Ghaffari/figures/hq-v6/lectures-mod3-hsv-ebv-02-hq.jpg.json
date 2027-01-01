@@ -1,0 +1,10 @@
+{
+ "kind": "fix2-missing",
+ "old": "figures/lectures/mod3/hsv-ebv-02.jpg",
+ "old_dims": "430x288",
+ "new": "figures/hq-v6/lectures-mod3-hsv-ebv-02-hq.jpg",
+ "new_dims": "1600x1024",
+ "source_page": "https://commons.wikimedia.org/wiki/File:EBV_infection_cycle_in_healthy_humans.png",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/EBV_infection_cycle_in_healthy_humans.png/1920px-EBV_infection_cycle_in_healthy_humans.png",
+ "commons_title": "File:EBV infection cycle in healthy humans.png"
+}

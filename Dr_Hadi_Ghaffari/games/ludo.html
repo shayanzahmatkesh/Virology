@@ -13,6 +13,7 @@
 .pawn.movable{filter:drop-shadow(0 0 5px #ffd94d)}
 @keyframes pulse{0%,100%{opacity:.25}50%{opacity:.75}}
 .halo{animation:pulse .8s infinite}</style>
+<link rel="stylesheet" href="../css/v3.css">
 </head>
 <body>
 <div class="g-wrap">
@@ -261,5 +262,6 @@ newGame();
 window.__ludo={get players(){return players},get turn(){return turn},get die(){return die},roll,movePawn,newGame,
   setDieForTest:d=>{die=d;movable=legalPawns(players[turn],d);render();}};
 </script>
+<script src="../js/v3.js"></script>
 </body>
 </html>

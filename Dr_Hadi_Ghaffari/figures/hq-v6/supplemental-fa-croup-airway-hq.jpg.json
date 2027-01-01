@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/supplemental/fa/croup-airway.svg",
+ "old_dims": "SVG vector (self-made)",
+ "new": "figures/hq-v6/supplemental-fa-croup-airway-hq.jpg",
+ "new_dims": "426x429",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Croup_steeple_sign.jpg",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/1/12/Croup_steeple_sign.jpg",
+ "commons_title": "File:Croup steeple sign.jpg"
+}

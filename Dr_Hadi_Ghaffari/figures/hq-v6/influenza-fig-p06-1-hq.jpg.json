@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/influenza/fig_p06_1.png",
+ "old_dims": "600x406",
+ "new": "figures/hq-v6/influenza-fig-p06-1-hq.jpg",
+ "new_dims": "1600x1065",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Influenza_A_virions_on_cilia_human_nasal_epithelium_SEM_high_magnification.jpg",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Influenza_A_virions_on_cilia_human_nasal_epithelium_SEM_high_magnification.jpg/1920px-Influenza_A_virions_on_cilia_human_nasal_epithelium_SEM_high_magnification.jpg",
+ "commons_title": "File:Influenza A virions on cilia human nasal epithelium SEM high magnification.jpg"
+}

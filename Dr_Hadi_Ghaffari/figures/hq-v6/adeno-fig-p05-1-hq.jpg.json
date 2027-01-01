@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/adeno/fig_p05_1.png",
+ "old_dims": "624x382",
+ "new": "figures/hq-v6/adeno-fig-p05-1-hq.jpg",
+ "new_dims": "700x602",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Adenovirus.jpg",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Adenovirus.jpg",
+ "commons_title": "File:Adenovirus.jpg"
+}

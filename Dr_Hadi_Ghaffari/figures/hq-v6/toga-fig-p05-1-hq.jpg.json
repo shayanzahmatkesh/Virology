@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/toga/fig_p05_1.png",
+ "old_dims": "547x428",
+ "new": "figures/hq-v6/toga-fig-p05-1-hq.jpg",
+ "new_dims": "563x560",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Sindbis_virus.jpg",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/5/58/EMD-2374sindbid.jpg",
+ "commons_title": "File:Sindbis virus.jpg"
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "fix3-missing",
+ "old": "figures/supplemental/fa/polio-pathogenesis.svg",
+ "old_dims": "SVG vector (self-made)",
+ "new": "figures/hq-v6/supplemental-fa-polio-pathogenesis-hq.jpg",
+ "new_dims": "1202x975",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Poliovirus_life_cycle.png",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Poliovirus_life_cycle.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+ "commons_title": "File:Poliovirus life cycle.png"
+}

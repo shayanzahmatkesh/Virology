@@ -1,0 +1,10 @@
+{
+ "kind": "fix3-missing",
+ "old": "figures/rabies/fig_p18_2.png",
+ "old_dims": "421x313",
+ "new": "figures/hq-v6/rabies-fig-p18-2-hq.jpg",
+ "new_dims": "1600x2085",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Rabies_Virus_EM_PHIL_1876.JPG",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rabies_Virus_EM_PHIL_1876.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+ "commons_title": "File:Rabies Virus EM PHIL 1876.JPG"
+}

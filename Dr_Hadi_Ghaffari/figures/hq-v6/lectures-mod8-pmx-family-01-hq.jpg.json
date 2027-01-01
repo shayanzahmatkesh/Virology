@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/lectures/mod8/pmx-family-01.jpg",
+ "old_dims": "800x304",
+ "new": "figures/hq-v6/lectures-mod8-pmx-family-01-hq.jpg",
+ "new_dims": "1600x1610",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Measles_virus.JPG",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Measles_virus.JPG/1920px-Measles_virus.JPG",
+ "commons_title": "File:Measles virus.JPG"
+}

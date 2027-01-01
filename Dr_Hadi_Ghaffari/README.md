@@ -4,7 +4,7 @@ A bilingual (Persian/English) study portal for medical virology, from virus stru
 
 **Live site:** https://shayanzahmatkesh.github.io/Virology/Dr_Hadi_Ghaffari/
 
-**Offline copy:** download the repository as a ZIP from GitHub (Code → Download ZIP), unzip it, and open `index.html` — or serve the folder locally (below). Flashcards, games, and the PDFs work without a connection; YouTube videos need one.
+**Offline copy:** [GitHub Releases](https://github.com/shayanzahmatkesh/Virology/releases) — or download the repository as a ZIP from GitHub (Code → Download ZIP), unzip it, and open `index.html` — or serve the folder locally (below). Flashcards, games, and the PDFs work without a connection; YouTube videos need one.
 
 ## What's inside
 
@@ -25,7 +25,7 @@ A bilingual (Persian/English) study portal for medical virology, from virus stru
 15. Retroviruses & HIV/AIDS
 16. Laboratory Diagnosis of Viral Infections
 
-Across the 16 modules: **125 sections, 253 captioned figures, and 280 questions** with descriptive answer keys, an exam-eve summary at the end of every module, 32 curated YouTube videos, spaced-repetition flashcards (SM-2) built from every question and summary, a small games room, and an interactive mindmap.
+Across the 16 modules: **125 sections, 234 captioned figures, and 280 questions** with descriptive answer keys, an exam-eve summary at the end of every module, 33 curated YouTube videos, spaced-repetition flashcards (SM-2) built from every question and summary, a small games room, and an interactive mindmap.
 
 ## Print editions
 

@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/hpv/fig_p04_1.png",
+ "old_dims": "491x216",
+ "new": "figures/hq-v6/hpv-fig-p04-1-hq.jpg",
+ "new_dims": "900x1200",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Papilloma_Virus_(HPV)_EM.jpg",
+ "source_file": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Papilloma_Virus_%28HPV%29_EM.jpg",
+ "commons_title": "File:Papilloma Virus (HPV) EM.jpg"
+}

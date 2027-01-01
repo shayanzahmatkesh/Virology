@@ -1,0 +1,10 @@
+{
+ "kind": "fallback",
+ "old": "figures/lectures/mod3/hsv-hsv12-02.jpg",
+ "old_dims": "526x334",
+ "new": "figures/hq-v6/lectures-mod3-hsv-hsv12-02-hq.jpg",
+ "new_dims": "1600x1197",
+ "source_page": "https://commons.wikimedia.org/wiki/File:Cold_sore.jpg",
+ "source_file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cold_sore.jpg/1920px-Cold_sore.jpg",
+ "commons_title": "File:Cold sore.jpg"
+}
